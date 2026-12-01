@@ -1,0 +1,1823 @@
+Nombre_Aseguradora,Nombre_Ataque,Nivel_Severidad,Costo_Estimado,Tiempo_Resolucion_Horas
+Rimac,Pishing,Bajo,5.0,60.0
+Afocat,Ataque,Medio,7.0,120.0
+Falabela,Filtracion,Alto,9.0,45.0
+Bcp,Pishing,Medio,3.0,50.0
+Rimac,Pishing,Bajo,5.0,60.0
+Afocat,Ataque,Medio,7.0,120.0
+Falabela,Filtracion,Alto,9.0,45.0
+Bcp,Pishing,Medio,3.0,50.0
+Rimac,Pishing,Bajo,5.0,60.0
+Afocat,Ataque,Medio,7.0,120.0
+Falabela,Filtracion,Alto,9.0,45.0
+Bcp,Pishing,Medio,3.0,50.0
+Rimac,Pishing,Bajo,5.0,60.0
+Afocat,Ataque,Medio,7.0,120.0
+Falabela,Filtracion,Alto,9.0,45.0
+Bcp,Pishing,Medio,3.0,50.0
+Rimac,Pishing,Bajo,5.0,60.0
+Afocat,Ataque,Medio,7.0,120.0
+Falabela,Filtracion,Alto,9.0,45.0
+Bcp,Pishing,Medio,3.0,50.0
+Rimac,Pishing,Bajo,5.0,60.0
+Afocat,Ataque,Medio,7.0,120.0
+Falabela,Filtracion,Alto,9.0,45.0
+Bcp,Pishing,Medio,3.0,50.0
+Rimac,Pishing,Bajo,5.0,60.0
+Afocat,Ataque,Medio,7.0,120.0
+Falabela,Filtracion,Alto,9.0,45.0
+Bcp,Pishing,Medio,3.0,50.0
+Rimac,Pishing,Bajo,5.0,60.0
+Afocat,Ataque,Medio,7.0,120.0
+Falabela,Filtracion,Alto,9.0,45.0
+Bcp,Pishing,Medio,3.0,50.0
+Rimac,Pishing,Bajo,5.0,60.0
+Afocat,Ataque,Medio,7.0,120.0
+Falabela,Filtracion,Alto,9.0,45.0
+Bcp,Pishing,Medio,3.0,50.0
+Rimac,Pishing,Bajo,5.0,60.0
+Afocat,Ataque,Medio,7.0,120.0
+Falabela,Filtracion,Alto,9.0,45.0
+Bcp,Pishing,Medio,3.0,50.0
+Aseguradora Peruana 08,Suplantación De Identidad,Crítico,1.3,264.0
+Aseguradora Peruana 05,Intrusión En Correo Corporativo,Bajo,9151.74,3.0
+Aseguradora Peruana 04,Acceso No Autorizado,Moderado,64179.8,38.0
+Aseguradora Peruana 05,Suplantación De Identidad,Crítico,2.36,178.0
+Aseguradora Peruana 06,Fuga De Información,Moderado,47564.4,39.0
+Aseguradora Peruana 03,Malware,Crítico,1.24,654.0
+Aseguradora Peruana 02,Acceso No Autorizado,Bajo,7330.36,15.0
+Aseguradora Peruana 03,Compromiso De Credenciales,Moderado,40081.3,32.0
+Aseguradora Peruana 06,Malware,Moderado,43783.6,76.0
+Aseguradora Peruana 12,Explotación De Vulnerabilidad,Crítico,998268.0,256.0
+Aseguradora Peruana 11,Ataque A Proveedor,Bajo,8565.24,14.0
+Aseguradora Peruana 11,Fraude Por Ingeniería Social,Alto,90027.8,188.0
+Aseguradora Peruana 11,Ransomware,Crítico,549455.0,78.0
+Aseguradora Peruana 04,Explotación De Vulnerabilidad,Alto,319493.0,151.0
+Aseguradora Peruana 05,Phishing,Moderado,17217.7,17.0
+Aseguradora Peruana 11,Malware,Moderado,37198.8,70.0
+Aseguradora Peruana 04,Intrusión En Correo Corporativo,Moderado,79304.8,19.0
+Aseguradora Peruana 03,Compromiso De Credenciales,Moderado,24169.3,10.0
+Aseguradora Peruana 07,Acceso No Autorizado,Alto,242416.0,162.0
+Aseguradora Peruana 05,Explotación De Vulnerabilidad,Alto,367024.0,82.0
+Aseguradora Peruana 03,Suplantación De Identidad,Bajo,857.44,13.0
+Aseguradora Peruana 02,Suplantación De Identidad,Alto,201986.0,166.0
+Aseguradora Peruana 05,Fuga De Información,Moderado,27923.0,79.0
+Aseguradora Peruana 03,Ataque A Proveedor,Bajo,1288.0,3.0
+Aseguradora Peruana 02,Fraude Por Ingeniería Social,Alto,172003.0,72.0
+Aseguradora Peruana 12,DDoS,Bajo,1823.48,11.0
+Aseguradora Peruana 05,Compromiso De Credenciales,Crítico,1.14,479.0
+Aseguradora Peruana 02,Suplantación De Identidad,Crítico,1.28,356.0
+Aseguradora Peruana 09,DDoS,Bajo,3656.19,21.0
+Aseguradora Peruana 03,Ataque A Proveedor,Crítico,1.55,472.0
+Aseguradora Peruana 10,Fraude Por Ingeniería Social,Alto,273430.0,90.0
+Aseguradora Peruana 10,Suplantación De Identidad,Moderado,22382.3,16.0
+Aseguradora Peruana 07,Intrusión En Correo Corporativo,Moderado,52966.8,29.0
+Aseguradora Peruana 12,Ransomware,Moderado,60883.1,73.0
+Aseguradora Peruana 04,DDoS,Crítico,1.99,655.0
+Aseguradora Peruana 02,Ransomware,Bajo,7280.1,13.0
+Aseguradora Peruana 09,Suplantación De Identidad,Moderado,62230.7,10.0
+Aseguradora Peruana 11,Fraude Por Ingeniería Social,Crítico,1.89,174.0
+Aseguradora Peruana 09,Fraude Por Ingeniería Social,Moderado,44368.3,87.0
+Aseguradora Peruana 10,Ataque A Proveedor,Alto,428395.0,63.0
+Aseguradora Peruana 05,Suplantación De Identidad,Alto,371786.0,32.0
+Aseguradora Peruana 03,Acceso No Autorizado,Crítico,1.25,451.0
+Aseguradora Peruana 01,Suplantación De Identidad,Alto,436872.0,64.0
+Aseguradora Peruana 04,Acceso No Autorizado,Moderado,40547.5,13.0
+Aseguradora Peruana 01,Suplantación De Identidad,Bajo,7624.79,18.0
+Aseguradora Peruana 12,Explotación De Vulnerabilidad,Moderado,65477.1,61.0
+Aseguradora Peruana 10,Compromiso De Credenciales,Moderado,14948.8,90.0
+Aseguradora Peruana 04,Phishing,Alto,162588.0,212.0
+Aseguradora Peruana 05,Intrusión En Correo Corporativo,Bajo,4445.27,7.0
+Aseguradora Peruana 07,Acceso No Autorizado,Moderado,58057.6,28.0
+Aseguradora Peruana 01,Intrusión En Correo Corporativo,Crítico,2.0,377.0
+Aseguradora Peruana 12,Suplantación De Identidad,Alto,448951.0,158.0
+Aseguradora Peruana 06,Acceso No Autorizado,Crítico,1.86,158.0
+Aseguradora Peruana 03,Explotación De Vulnerabilidad,Moderado,24297.5,94.0
+Aseguradora Peruana 08,Fuga De Información,Bajo,8504.83,5.0
+Aseguradora Peruana 02,DDoS,Crítico,572258.0,386.0
+Aseguradora Peruana 11,Acceso No Autorizado,Bajo,1815.48,7.0
+Aseguradora Peruana 02,Suplantación De Identidad,Crítico,637011.0,159.0
+Aseguradora Peruana 09,Fraude Por Ingeniería Social,Bajo,11603.0,9.0
+Aseguradora Peruana 12,Phishing,Moderado,52379.2,43.0
+Aseguradora Peruana 08,Malware,Moderado,31598.8,57.0
+Aseguradora Peruana 01,DDoS,Bajo,11182.2,19.0
+Aseguradora Peruana 03,Intrusión En Correo Corporativo,Bajo,6846.97,11.0
+Aseguradora Peruana 12,Explotación De Vulnerabilidad,Moderado,38859.9,9.0
+Aseguradora Peruana 03,Ataque A Proveedor,Alto,251036.0,93.0
+Aseguradora Peruana 07,Ransomware,Moderado,55853.7,48.0
+Aseguradora Peruana 12,Explotación De Vulnerabilidad,Moderado,74544.3,17.0
+Aseguradora Peruana 05,Intrusión En Correo Corporativo,Crítico,2.25,81.0
+Aseguradora Peruana 06,Compromiso De Credenciales,Alto,421995.0,156.0
+Aseguradora Peruana 01,DDoS,Bajo,7160.57,18.0
+Aseguradora Peruana 08,Intrusión En Correo Corporativo,Bajo,11016.1,23.0
+Aseguradora Peruana 11,Fuga De Información,Alto,411906.0,235.0
+Aseguradora Peruana 10,Malware,Alto,444243.0,142.0
+Aseguradora Peruana 06,Fuga De Información,Crítico,1.54,351.0
+Aseguradora Peruana 09,Fraude Por Ingeniería Social,Crítico,1.11,361.0
+Aseguradora Peruana 01,Suplantación De Identidad,Alto,98714.1,109.0
+Aseguradora Peruana 07,Suplantación De Identidad,Alto,307948.0,137.0
+Aseguradora Peruana 01,Suplantación De Identidad,Moderado,27575.3,10.0
+Aseguradora Peruana 07,Compromiso De Credenciales,Bajo,6084.88,13.0
+Aseguradora Peruana 07,Ataque A Proveedor,Crítico,591299.0,548.0
+Aseguradora Peruana 08,Intrusión En Correo Corporativo,Bajo,2460.89,21.0
+Aseguradora Peruana 12,DDoS,Alto,398054.0,42.0
+Aseguradora Peruana 09,DDoS,Moderado,17479.3,25.0
+Aseguradora Peruana 04,DDoS,Alto,279517.0,209.0
+Aseguradora Peruana 07,Explotación De Vulnerabilidad,Moderado,14968.0,66.0
+Aseguradora Peruana 08,Compromiso De Credenciales,Bajo,3351.07,4.0
+Aseguradora Peruana 11,Explotación De Vulnerabilidad,Moderado,37889.8,23.0
+Aseguradora Peruana 11,DDoS,Bajo,1409.31,15.0
+Aseguradora Peruana 07,Fuga De Información,Bajo,774.97,18.0
+Aseguradora Peruana 09,Suplantación De Identidad,Crítico,2.08,463.0
+Aseguradora Peruana 08,Ransomware,Moderado,57395.3,77.0
+Aseguradora Peruana 03,Ransomware,Bajo,6239.01,13.0
+Aseguradora Peruana 04,Fuga De Información,Alto,361745.0,197.0
+Aseguradora Peruana 03,Ransomware,Moderado,20258.8,13.0
+Aseguradora Peruana 06,Phishing,Alto,285180.0,50.0
+Aseguradora Peruana 05,Compromiso De Credenciales,Crítico,1.98,418.0
+Aseguradora Peruana 12,Intrusión En Correo Corporativo,Bajo,4376.79,10.0
+Aseguradora Peruana 10,Ataque A Proveedor,Crítico,1.93,374.0
+Aseguradora Peruana 12,Ransomware,Crítico,1.58,350.0
+Aseguradora Peruana 04,Suplantación De Identidad,Alto,237301.0,163.0
+Aseguradora Peruana 10,Suplantación De Identidad,Bajo,5290.75,21.0
+Aseguradora Peruana 12,Acceso No Autorizado,Crítico,2.02,104.0
+Aseguradora Peruana 07,Explotación De Vulnerabilidad,Bajo,10219.3,20.0
+Aseguradora Peruana 04,Ransomware,Bajo,10818.8,17.0
+Aseguradora Peruana 01,Malware,Crítico,2.22,411.0
+Aseguradora Peruana 07,Fraude Por Ingeniería Social,Crítico,958954.0,235.0
+Aseguradora Peruana 12,DDoS,Crítico,1.9,250.0
+Aseguradora Peruana 01,Fraude Por Ingeniería Social,Bajo,11468.9,24.0
+Aseguradora Peruana 06,Malware,Bajo,8100.57,10.0
+Aseguradora Peruana 04,Acceso No Autorizado,Moderado,32822.0,80.0
+Aseguradora Peruana 06,Phishing,Moderado,70629.6,17.0
+Aseguradora Peruana 11,Explotación De Vulnerabilidad,Moderado,45295.5,25.0
+Aseguradora Peruana 01,Fraude Por Ingeniería Social,Moderado,32663.5,32.0
+Aseguradora Peruana 02,DDoS,Moderado,23370.1,41.0
+Aseguradora Peruana 01,Compromiso De Credenciales,Alto,102505.0,146.0
+Aseguradora Peruana 01,Explotación De Vulnerabilidad,Alto,176775.0,116.0
+Aseguradora Peruana 10,Explotación De Vulnerabilidad,Alto,435240.0,49.0
+Aseguradora Peruana 07,Compromiso De Credenciales,Bajo,6312.61,8.0
+Aseguradora Peruana 03,Malware,Moderado,71150.7,78.0
+Aseguradora Peruana 12,Suplantación De Identidad,Alto,144989.0,27.0
+Aseguradora Peruana 08,Acceso No Autorizado,Alto,448509.0,143.0
+Aseguradora Peruana 03,Malware,Crítico,1.23,208.0
+Aseguradora Peruana 10,Ransomware,Bajo,11982.2,4.0
+Aseguradora Peruana 12,Compromiso De Credenciales,Alto,410048.0,133.0
+Aseguradora Peruana 03,Acceso No Autorizado,Moderado,79027.3,72.0
+Aseguradora Peruana 08,Suplantación De Identidad,Moderado,16643.5,62.0
+Aseguradora Peruana 07,Acceso No Autorizado,Bajo,3208.49,9.0
+Aseguradora Peruana 01,Phishing,Bajo,1957.72,14.0
+Aseguradora Peruana 06,Compromiso De Credenciales,Bajo,10605.3,10.0
+Aseguradora Peruana 07,Fraude Por Ingeniería Social,Bajo,4959.69,3.0
+Aseguradora Peruana 07,Malware,Alto,182955.0,236.0
+Aseguradora Peruana 04,Fuga De Información,Bajo,11636.6,13.0
+Aseguradora Peruana 12,Ransomware,Bajo,5452.53,5.0
+Aseguradora Peruana 11,Ataque A Proveedor,Moderado,25967.3,80.0
+Aseguradora Peruana 02,Fraude Por Ingeniería Social,Bajo,3523.92,19.0
+Aseguradora Peruana 04,Phishing,Alto,297723.0,25.0
+Aseguradora Peruana 12,Fraude Por Ingeniería Social,Moderado,15683.6,89.0
+Aseguradora Peruana 11,Explotación De Vulnerabilidad,Alto,243555.0,37.0
+Aseguradora Peruana 07,Malware,Crítico,1.29,418.0
+Aseguradora Peruana 04,Phishing,Crítico,1.85,177.0
+Aseguradora Peruana 05,Intrusión En Correo Corporativo,Bajo,4257.27,14.0
+Aseguradora Peruana 02,Fuga De Información,Bajo,10784.1,22.0
+Aseguradora Peruana 05,Suplantación De Identidad,Alto,296287.0,234.0
+Aseguradora Peruana 05,Fuga De Información,Alto,351186.0,54.0
+Aseguradora Peruana 02,Compromiso De Credenciales,Crítico,1.64,589.0
+Aseguradora Peruana 10,Fraude Por Ingeniería Social,Bajo,8097.73,3.0
+Aseguradora Peruana 03,Fraude Por Ingeniería Social,Moderado,37163.6,47.0
+Aseguradora Peruana 05,Phishing,Crítico,2.35,537.0
+Aseguradora Peruana 06,Malware,Bajo,2591.16,7.0
+Aseguradora Peruana 07,Malware,Moderado,67452.3,89.0
+Aseguradora Peruana 04,Fuga De Información,Crítico,514720.0,184.0
+Aseguradora Peruana 03,Explotación De Vulnerabilidad,Bajo,8309.21,12.0
+Aseguradora Peruana 04,Intrusión En Correo Corporativo,Bajo,1238.63,14.0
+Aseguradora Peruana 09,Acceso No Autorizado,Crítico,1.98,211.0
+Aseguradora Peruana 11,Fraude Por Ingeniería Social,Bajo,6679.86,21.0
+Aseguradora Peruana 01,Ransomware,Alto,240944.0,57.0
+Aseguradora Peruana 12,Malware,Bajo,7778.38,19.0
+Aseguradora Peruana 12,DDoS,Moderado,16074.1,62.0
+Aseguradora Peruana 04,Explotación De Vulnerabilidad,Alto,399904.0,228.0
+Aseguradora Peruana 06,Explotación De Vulnerabilidad,Bajo,7886.89,15.0
+Aseguradora Peruana 09,DDoS,Bajo,11408.0,24.0
+Aseguradora Peruana 08,Suplantación De Identidad,Crítico,578755.0,583.0
+Aseguradora Peruana 09,Malware,Alto,447826.0,41.0
+Aseguradora Peruana 04,Ataque A Proveedor,Moderado,28830.8,50.0
+Aseguradora Peruana 04,Fuga De Información,Alto,381006.0,230.0
+Aseguradora Peruana 06,Ransomware,Crítico,1.73,199.0
+Aseguradora Peruana 06,Ransomware,Alto,380355.0,166.0
+Aseguradora Peruana 01,DDoS,Alto,107765.0,187.0
+Aseguradora Peruana 10,Suplantación De Identidad,Moderado,42059.0,40.0
+Aseguradora Peruana 06,Compromiso De Credenciales,Crítico,653677.0,448.0
+Aseguradora Peruana 06,Fuga De Información,Alto,142628.0,208.0
+Aseguradora Peruana 03,Intrusión En Correo Corporativo,Moderado,67181.8,14.0
+Aseguradora Peruana 03,DDoS,Alto,107329.0,112.0
+Aseguradora Peruana 04,Ransomware,Bajo,10391.6,24.0
+Aseguradora Peruana 07,Acceso No Autorizado,Crítico,840340.0,171.0
+Aseguradora Peruana 07,Ataque A Proveedor,Moderado,79770.9,76.0
+Aseguradora Peruana 05,Compromiso De Credenciales,Alto,198832.0,189.0
+Aseguradora Peruana 06,Acceso No Autorizado,Crítico,1.07,87.0
+Aseguradora Peruana 06,Ataque A Proveedor,Crítico,2.32,586.0
+Aseguradora Peruana 12,Compromiso De Credenciales,Moderado,52288.3,47.0
+Aseguradora Peruana 05,Acceso No Autorizado,Crítico,1.59,302.0
+Aseguradora Peruana 10,Compromiso De Credenciales,Bajo,2152.19,23.0
+Aseguradora Peruana 09,Malware,Moderado,37650.3,47.0
+Aseguradora Peruana 09,Phishing,Bajo,5230.39,1.0
+Aseguradora Peruana 02,Acceso No Autorizado,Bajo,5698.49,23.0
+Aseguradora Peruana 07,Ransomware,Moderado,34665.0,91.0
+Aseguradora Peruana 11,Ransomware,Moderado,15645.4,25.0
+Aseguradora Peruana 11,Fraude Por Ingeniería Social,Bajo,8407.66,4.0
+Aseguradora Peruana 05,DDoS,Moderado,34967.3,79.0
+Aseguradora Peruana 08,Fraude Por Ingeniería Social,Bajo,7837.95,3.0
+Aseguradora Peruana 10,Ataque A Proveedor,Moderado,19766.0,75.0
+Aseguradora Peruana 11,Suplantación De Identidad,Moderado,77052.2,67.0
+Aseguradora Peruana 12,Explotación De Vulnerabilidad,Crítico,1.94,213.0
+Aseguradora Peruana 11,Suplantación De Identidad,Moderado,45437.4,96.0
+Aseguradora Peruana 05,Acceso No Autorizado,Alto,319083.0,224.0
+Aseguradora Peruana 06,Acceso No Autorizado,Crítico,1.17,223.0
+Aseguradora Peruana 09,Malware,Bajo,7857.63,6.0
+Aseguradora Peruana 07,Malware,Alto,135211.0,120.0
+Interseguro,Suplantación De Identidad,Crítico,1.3,264.0
+Vida Cámara,Intrusión En Correo Corporativo,Bajo,9151.74,3.0
+Interseguro,Acceso No Autorizado,Moderado,64179.8,38.0
+Rímac Seguros,Suplantación De Identidad,Crítico,2.36,178.0
+Rigel Perú,Fuga De Información,Moderado,47564.4,39.0
+Mapfre Perú Vida,Malware,Crítico,1.24,654.0
+Bnp Paribas Cardif,Acceso No Autorizado,Bajo,7330.36,15.0
+La Positiva Vida,Compromiso De Credenciales,Moderado,40081.3,32.0
+Protecta Security,Malware,Moderado,43783.6,76.0
+La Positiva Seguros,Explotación De Vulnerabilidad,Crítico,998268.0,256.0
+Avla Perú,Ataque A Proveedor,Bajo,8565.24,14.0
+Insur,Fraude Por Ingeniería Social,Alto,90027.8,188.0
+Crecer Seguros,Ransomware,Crítico,549455.0,78.0
+Rigel Perú,Explotación De Vulnerabilidad,Alto,319493.0,151.0
+Mapfre Perú,Phishing,Moderado,17217.7,17.0
+Insur,Malware,Moderado,37198.8,70.0
+Insur,Intrusión En Correo Corporativo,Moderado,79304.8,19.0
+La Positiva Seguros,Compromiso De Credenciales,Moderado,24169.3,10.0
+Rigel Perú,Acceso No Autorizado,Alto,242416.0,162.0
+Mapfre Perú Vida,Explotación De Vulnerabilidad,Alto,367024.0,82.0
+Interseguro,Suplantación De Identidad,Bajo,857.44,13.0
+Vida Cámara,Suplantación De Identidad,Alto,201986.0,166.0
+La Positiva Seguros,Fuga De Información,Moderado,27923.0,79.0
+Vida Cámara,Ataque A Proveedor,Bajo,1288.0,3.0
+Vida Cámara,Fraude Por Ingeniería Social,Alto,172003.0,72.0
+Chubb Perú,DDoS,Bajo,1823.48,11.0
+Mapfre Perú Vida,Compromiso De Credenciales,Crítico,1.14,479.0
+Rímac Seguros,Suplantación De Identidad,Crítico,1.28,356.0
+La Positiva Vida,DDoS,Bajo,3656.19,21.0
+Mapfre Perú Vida,Ataque A Proveedor,Crítico,1.55,472.0
+Rigel Perú,Fraude Por Ingeniería Social,Alto,273430.0,90.0
+Avla Perú,Suplantación De Identidad,Moderado,22382.3,16.0
+Rigel Perú,Intrusión En Correo Corporativo,Moderado,52966.8,29.0
+Mapfre Perú Vida,Ransomware,Moderado,60883.1,73.0
+La Positiva Seguros,DDoS,Crítico,1.99,655.0
+Secrex,Ransomware,Bajo,7280.1,13.0
+Avla Perú,Suplantación De Identidad,Moderado,62230.7,10.0
+Bnp Paribas Cardif,Fraude Por Ingeniería Social,Crítico,1.89,174.0
+La Positiva Vida,Fraude Por Ingeniería Social,Moderado,44368.3,87.0
+Vida Cámara,Ataque A Proveedor,Alto,428395.0,63.0
+Protecta Security,Suplantación De Identidad,Alto,371786.0,32.0
+Avla Perú,Acceso No Autorizado,Crítico,1.25,451.0
+La Positiva Vida,Suplantación De Identidad,Alto,436872.0,64.0
+Coface,Acceso No Autorizado,Moderado,40547.5,13.0
+Vida Cámara,Suplantación De Identidad,Bajo,7624.79,18.0
+Avla Perú,Explotación De Vulnerabilidad,Moderado,65477.1,61.0
+La Positiva Vida,Compromiso De Credenciales,Moderado,14948.8,90.0
+Secrex,Phishing,Alto,162588.0,212.0
+Mapfre Perú Vida,Intrusión En Correo Corporativo,Bajo,4445.27,7.0
+Crecer Seguros,Acceso No Autorizado,Moderado,58057.6,28.0
+Protecta Security,Intrusión En Correo Corporativo,Crítico,2.0,377.0
+Rímac Seguros,Suplantación De Identidad,Alto,448951.0,158.0
+Rigel Perú,Acceso No Autorizado,Crítico,1.86,158.0
+Avla Perú,Explotación De Vulnerabilidad,Moderado,24297.5,94.0
+Vida Cámara,Fuga De Información,Bajo,8504.83,5.0
+Crecer Seguros,DDoS,Crítico,572258.0,386.0
+Pacífico Seguros,Acceso No Autorizado,Bajo,1815.48,7.0
+Mapfre Perú,Suplantación De Identidad,Crítico,637011.0,159.0
+Coface,Fraude Por Ingeniería Social,Bajo,11603.0,9.0
+Secrex,Phishing,Moderado,52379.2,43.0
+Mapfre Perú,Malware,Moderado,31598.8,57.0
+Vida Cámara,DDoS,Bajo,11182.2,19.0
+Protecta Security,Intrusión En Correo Corporativo,Bajo,6846.97,11.0
+Crecer Seguros,Explotación De Vulnerabilidad,Moderado,38859.9,9.0
+Insur,Ataque A Proveedor,Alto,251036.0,93.0
+Insur,Ransomware,Moderado,55853.7,48.0
+Bnp Paribas Cardif,Explotación De Vulnerabilidad,Moderado,74544.3,17.0
+Hdi Seguros,Intrusión En Correo Corporativo,Crítico,2.25,81.0
+Coface,Compromiso De Credenciales,Alto,421995.0,156.0
+Hdi Seguros,DDoS,Bajo,7160.57,18.0
+Interseguro,Intrusión En Correo Corporativo,Bajo,11016.1,23.0
+La Positiva Vida,Fuga De Información,Alto,411906.0,235.0
+Pacífico Seguros,Malware,Alto,444243.0,142.0
+Secrex,Fuga De Información,Crítico,1.54,351.0
+La Positiva Vida,Fraude Por Ingeniería Social,Crítico,1.11,361.0
+La Positiva Seguros,Suplantación De Identidad,Alto,98714.1,109.0
+Chubb Perú,Suplantación De Identidad,Alto,307948.0,137.0
+Chubb Perú,Suplantación De Identidad,Moderado,27575.3,10.0
+Rigel Perú,Compromiso De Credenciales,Bajo,6084.88,13.0
+Mapfre Perú Vida,Ataque A Proveedor,Crítico,591299.0,548.0
+Protecta Security,Intrusión En Correo Corporativo,Bajo,2460.89,21.0
+Pacífico Seguros,DDoS,Alto,398054.0,42.0
+La Positiva Seguros,DDoS,Moderado,17479.3,25.0
+Avla Perú,DDoS,Alto,279517.0,209.0
+Secrex,Explotación De Vulnerabilidad,Moderado,14968.0,66.0
+Secrex,Compromiso De Credenciales,Bajo,3351.07,4.0
+Crecer Seguros,Explotación De Vulnerabilidad,Moderado,37889.8,23.0
+La Positiva Seguros,DDoS,Bajo,1409.31,15.0
+Insur,Fuga De Información,Bajo,774.97,18.0
+Mapfre Perú Vida,Suplantación De Identidad,Crítico,2.08,463.0
+Secrex,Ransomware,Moderado,57395.3,77.0
+Coface,Ransomware,Bajo,6239.01,13.0
+La Positiva Vida,Fuga De Información,Alto,361745.0,197.0
+Pacífico Seguros,Ransomware,Moderado,20258.8,13.0
+Hdi Seguros,Phishing,Alto,285180.0,50.0
+Vida Cámara,Compromiso De Credenciales,Crítico,1.98,418.0
+Vida Cámara,Intrusión En Correo Corporativo,Bajo,4376.79,10.0
+Protecta Security,Ataque A Proveedor,Crítico,1.93,374.0
+Rímac Seguros,Ransomware,Crítico,1.58,350.0
+Bnp Paribas Cardif,Suplantación De Identidad,Alto,237301.0,163.0
+Crecer Seguros,Suplantación De Identidad,Bajo,5290.75,21.0
+Insur,Acceso No Autorizado,Crítico,2.02,104.0
+Interseguro,Explotación De Vulnerabilidad,Bajo,10219.3,20.0
+Avla Perú,Ransomware,Bajo,10818.8,17.0
+Mapfre Perú,Malware,Crítico,2.22,411.0
+Interseguro,Fraude Por Ingeniería Social,Crítico,958954.0,235.0
+Chubb Perú,DDoS,Crítico,1.9,250.0
+Pacífico Seguros,Fraude Por Ingeniería Social,Bajo,11468.9,24.0
+Interseguro,Malware,Bajo,8100.57,10.0
+Vida Cámara,Acceso No Autorizado,Moderado,32822.0,80.0
+Coface,Phishing,Moderado,70629.6,17.0
+Hdi Seguros,Explotación De Vulnerabilidad,Moderado,45295.5,25.0
+Bnp Paribas Cardif,Fraude Por Ingeniería Social,Moderado,32663.5,32.0
+Secrex,DDoS,Moderado,23370.1,41.0
+Avla Perú,Compromiso De Credenciales,Alto,102505.0,146.0
+Secrex,Explotación De Vulnerabilidad,Alto,176775.0,116.0
+Rímac Seguros,Explotación De Vulnerabilidad,Alto,435240.0,49.0
+Coface,Compromiso De Credenciales,Bajo,6312.61,8.0
+Interseguro,Malware,Moderado,71150.7,78.0
+Interseguro,Suplantación De Identidad,Alto,144989.0,27.0
+La Positiva Vida,Acceso No Autorizado,Alto,448509.0,143.0
+Chubb Perú,Malware,Crítico,1.23,208.0
+La Positiva Vida,Ransomware,Bajo,11982.2,4.0
+Secrex,Compromiso De Credenciales,Alto,410048.0,133.0
+Interseguro,Acceso No Autorizado,Moderado,79027.3,72.0
+Avla Perú,Suplantación De Identidad,Moderado,16643.5,62.0
+La Positiva Seguros,Acceso No Autorizado,Bajo,3208.49,9.0
+Coface,Phishing,Bajo,1957.72,14.0
+Insur,Compromiso De Credenciales,Bajo,10605.3,10.0
+Chubb Perú,Fraude Por Ingeniería Social,Bajo,4959.69,3.0
+Coface,Malware,Alto,182955.0,236.0
+Hdi Seguros,Fuga De Información,Bajo,11636.6,13.0
+Coface,Ransomware,Bajo,5452.53,5.0
+Interseguro,Ataque A Proveedor,Moderado,25967.3,80.0
+Hdi Seguros,Fraude Por Ingeniería Social,Bajo,3523.92,19.0
+Chubb Perú,Phishing,Alto,297723.0,25.0
+Bnp Paribas Cardif,Fraude Por Ingeniería Social,Moderado,15683.6,89.0
+Rímac Seguros,Explotación De Vulnerabilidad,Alto,243555.0,37.0
+Pacífico Seguros,Malware,Crítico,1.29,418.0
+Rigel Perú,Phishing,Crítico,1.85,177.0
+Bnp Paribas Cardif,Intrusión En Correo Corporativo,Bajo,4257.27,14.0
+Avla Perú,Fuga De Información,Bajo,10784.1,22.0
+Mapfre Perú,Suplantación De Identidad,Alto,296287.0,234.0
+Bnp Paribas Cardif,Fuga De Información,Alto,351186.0,54.0
+Avla Perú,Compromiso De Credenciales,Crítico,1.64,589.0
+Avla Perú,Fraude Por Ingeniería Social,Bajo,8097.73,3.0
+Hdi Seguros,Fraude Por Ingeniería Social,Moderado,37163.6,47.0
+Crecer Seguros,Phishing,Crítico,2.35,537.0
+Pacífico Seguros,Malware,Bajo,2591.16,7.0
+Rigel Perú,Malware,Moderado,67452.3,89.0
+Chubb Perú,Fuga De Información,Crítico,514720.0,184.0
+Vida Cámara,Explotación De Vulnerabilidad,Bajo,8309.21,12.0
+Hdi Seguros,Intrusión En Correo Corporativo,Bajo,1238.63,14.0
+Chubb Perú,Acceso No Autorizado,Crítico,1.98,211.0
+Bnp Paribas Cardif,Fraude Por Ingeniería Social,Bajo,6679.86,21.0
+Mapfre Perú,Ransomware,Alto,240944.0,57.0
+Avla Perú,Malware,Bajo,7778.38,19.0
+Rigel Perú,DDoS,Moderado,16074.1,62.0
+Mapfre Perú Vida,Explotación De Vulnerabilidad,Alto,399904.0,228.0
+Coface,Explotación De Vulnerabilidad,Bajo,7886.89,15.0
+Pacífico Seguros,DDoS,Bajo,11408.0,24.0
+Secrex,Suplantación De Identidad,Crítico,578755.0,583.0
+Insur,Malware,Alto,447826.0,41.0
+Rigel Perú,Ataque A Proveedor,Moderado,28830.8,50.0
+Protecta Security,Fuga De Información,Alto,381006.0,230.0
+La Positiva Seguros,Ransomware,Crítico,1.73,199.0
+Rigel Perú,Ransomware,Alto,380355.0,166.0
+Pacífico Seguros,DDoS,Alto,107765.0,187.0
+La Positiva Seguros,Suplantación De Identidad,Moderado,42059.0,40.0
+Hdi Seguros,Compromiso De Credenciales,Crítico,653677.0,448.0
+Insur,Fuga De Información,Alto,142628.0,208.0
+Mapfre Perú,Intrusión En Correo Corporativo,Moderado,67181.8,14.0
+La Positiva Seguros,DDoS,Alto,107329.0,112.0
+Secrex,Ransomware,Bajo,10391.6,24.0
+Rigel Perú,Acceso No Autorizado,Crítico,840340.0,171.0
+Pacífico Seguros,Ataque A Proveedor,Moderado,79770.9,76.0
+Bnp Paribas Cardif,Compromiso De Credenciales,Alto,198832.0,189.0
+Mapfre Perú,Acceso No Autorizado,Crítico,1.07,87.0
+Pacífico Seguros,Ataque A Proveedor,Crítico,2.32,586.0
+Vida Cámara,Compromiso De Credenciales,Moderado,52288.3,47.0
+Bnp Paribas Cardif,Acceso No Autorizado,Crítico,1.59,302.0
+Insur,Compromiso De Credenciales,Bajo,2152.19,23.0
+Crecer Seguros,Malware,Moderado,37650.3,47.0
+Rigel Perú,Phishing,Bajo,5230.39,1.0
+Interseguro,Acceso No Autorizado,Bajo,5698.49,23.0
+Crecer Seguros,Ransomware,Moderado,34665.0,91.0
+La Positiva Seguros,Ransomware,Moderado,15645.4,25.0
+Avla Perú,Fraude Por Ingeniería Social,Bajo,8407.66,4.0
+Coface,DDoS,Moderado,34967.3,79.0
+Interseguro,Fraude Por Ingeniería Social,Bajo,7837.95,3.0
+Insur,Ataque A Proveedor,Moderado,19766.0,75.0
+Mapfre Perú Vida,Suplantación De Identidad,Moderado,77052.2,67.0
+Insur,Explotación De Vulnerabilidad,Crítico,1.94,213.0
+Insur,Suplantación De Identidad,Moderado,45437.4,96.0
+Avla Perú,Acceso No Autorizado,Alto,319083.0,224.0
+Rímac Seguros,Acceso No Autorizado,Crítico,1.17,223.0
+Hdi Seguros,Malware,Bajo,7857.63,6.0
+Hdi Seguros,Malware,Alto,135211.0,120.0
+Interseguro,Suplantación De Identidad,Crítico,1.3,264.0
+Vida Cámara,Intrusión En Correo Corporativo,Bajo,9151.74,3.0
+Interseguro,Acceso No Autorizado,Moderado,64179.8,38.0
+Rímac Seguros,Suplantación De Identidad,Crítico,2.36,178.0
+Rigel Perú,Fuga De Información,Moderado,47564.4,39.0
+Mapfre Perú Vida,Malware,Crítico,1.24,654.0
+Bnp Paribas Cardif,Acceso No Autorizado,Bajo,7330.36,15.0
+La Positiva Vida,Compromiso De Credenciales,Moderado,40081.3,32.0
+Protecta Security,Malware,Moderado,43783.6,76.0
+La Positiva Seguros,Explotación De Vulnerabilidad,Crítico,998268.0,256.0
+Avla Perú,Ataque A Proveedor,Bajo,8565.24,14.0
+Insur,Fraude Por Ingeniería Social,Alto,90027.8,188.0
+Crecer Seguros,Ransomware,Crítico,549455.0,78.0
+Rigel Perú,Explotación De Vulnerabilidad,Alto,319493.0,151.0
+Mapfre Perú,Phishing,Moderado,17217.7,17.0
+Insur,Malware,Moderado,37198.8,70.0
+Insur,Intrusión En Correo Corporativo,Moderado,79304.8,19.0
+La Positiva Seguros,Compromiso De Credenciales,Moderado,24169.3,10.0
+Rigel Perú,Acceso No Autorizado,Alto,242416.0,162.0
+Mapfre Perú Vida,Explotación De Vulnerabilidad,Alto,367024.0,82.0
+Interseguro,Suplantación De Identidad,Bajo,857.44,13.0
+Vida Cámara,Suplantación De Identidad,Alto,201986.0,166.0
+La Positiva Seguros,Fuga De Información,Moderado,27923.0,79.0
+Vida Cámara,Ataque A Proveedor,Bajo,1288.0,3.0
+Vida Cámara,Fraude Por Ingeniería Social,Alto,172003.0,72.0
+Chubb Perú,DDoS,Bajo,1823.48,11.0
+Mapfre Perú Vida,Compromiso De Credenciales,Crítico,1.14,479.0
+Rímac Seguros,Suplantación De Identidad,Crítico,1.28,356.0
+La Positiva Vida,DDoS,Bajo,3656.19,21.0
+Mapfre Perú Vida,Ataque A Proveedor,Crítico,1.55,472.0
+Rigel Perú,Fraude Por Ingeniería Social,Alto,273430.0,90.0
+Avla Perú,Suplantación De Identidad,Moderado,22382.3,16.0
+Rigel Perú,Intrusión En Correo Corporativo,Moderado,52966.8,29.0
+Mapfre Perú Vida,Ransomware,Moderado,60883.1,73.0
+La Positiva Seguros,DDoS,Crítico,1.99,655.0
+Secrex,Ransomware,Bajo,7280.1,13.0
+Avla Perú,Suplantación De Identidad,Moderado,62230.7,10.0
+Bnp Paribas Cardif,Fraude Por Ingeniería Social,Crítico,1.89,174.0
+La Positiva Vida,Fraude Por Ingeniería Social,Moderado,44368.3,87.0
+Vida Cámara,Ataque A Proveedor,Alto,428395.0,63.0
+Protecta Security,Suplantación De Identidad,Alto,371786.0,32.0
+Avla Perú,Acceso No Autorizado,Crítico,1.25,451.0
+La Positiva Vida,Suplantación De Identidad,Alto,436872.0,64.0
+Coface,Acceso No Autorizado,Moderado,40547.5,13.0
+Vida Cámara,Suplantación De Identidad,Bajo,7624.79,18.0
+Avla Perú,Explotación De Vulnerabilidad,Moderado,65477.1,61.0
+La Positiva Vida,Compromiso De Credenciales,Moderado,14948.8,90.0
+Secrex,Phishing,Alto,162588.0,212.0
+Mapfre Perú Vida,Intrusión En Correo Corporativo,Bajo,4445.27,7.0
+Crecer Seguros,Acceso No Autorizado,Moderado,58057.6,28.0
+Protecta Security,Intrusión En Correo Corporativo,Crítico,2.0,377.0
+Rímac Seguros,Suplantación De Identidad,Alto,448951.0,158.0
+Rigel Perú,Acceso No Autorizado,Crítico,1.86,158.0
+Avla Perú,Explotación De Vulnerabilidad,Moderado,24297.5,94.0
+Vida Cámara,Fuga De Información,Bajo,8504.83,5.0
+Crecer Seguros,DDoS,Crítico,572258.0,386.0
+Pacífico Seguros,Acceso No Autorizado,Bajo,1815.48,7.0
+Mapfre Perú,Suplantación De Identidad,Crítico,637011.0,159.0
+Coface,Fraude Por Ingeniería Social,Bajo,11603.0,9.0
+Secrex,Phishing,Moderado,52379.2,43.0
+Mapfre Perú,Malware,Moderado,31598.8,57.0
+Vida Cámara,DDoS,Bajo,11182.2,19.0
+Protecta Security,Intrusión En Correo Corporativo,Bajo,6846.97,11.0
+Crecer Seguros,Explotación De Vulnerabilidad,Moderado,38859.9,9.0
+Insur,Ataque A Proveedor,Alto,251036.0,93.0
+Insur,Ransomware,Moderado,55853.7,48.0
+Bnp Paribas Cardif,Explotación De Vulnerabilidad,Moderado,74544.3,17.0
+Hdi Seguros,Intrusión En Correo Corporativo,Crítico,2.25,81.0
+Coface,Compromiso De Credenciales,Alto,421995.0,156.0
+Hdi Seguros,DDoS,Bajo,7160.57,18.0
+Interseguro,Intrusión En Correo Corporativo,Bajo,11016.1,23.0
+La Positiva Vida,Fuga De Información,Alto,411906.0,235.0
+Pacífico Seguros,Malware,Alto,444243.0,142.0
+Secrex,Fuga De Información,Crítico,1.54,351.0
+La Positiva Vida,Fraude Por Ingeniería Social,Crítico,1.11,361.0
+La Positiva Seguros,Suplantación De Identidad,Alto,98714.1,109.0
+Chubb Perú,Suplantación De Identidad,Alto,307948.0,137.0
+Chubb Perú,Suplantación De Identidad,Moderado,27575.3,10.0
+Rigel Perú,Compromiso De Credenciales,Bajo,6084.88,13.0
+Mapfre Perú Vida,Ataque A Proveedor,Crítico,591299.0,548.0
+Protecta Security,Intrusión En Correo Corporativo,Bajo,2460.89,21.0
+Pacífico Seguros,DDoS,Alto,398054.0,42.0
+La Positiva Seguros,DDoS,Moderado,17479.3,25.0
+Avla Perú,DDoS,Alto,279517.0,209.0
+Secrex,Explotación De Vulnerabilidad,Moderado,14968.0,66.0
+Secrex,Compromiso De Credenciales,Bajo,3351.07,4.0
+Crecer Seguros,Explotación De Vulnerabilidad,Moderado,37889.8,23.0
+La Positiva Seguros,DDoS,Bajo,1409.31,15.0
+Insur,Fuga De Información,Bajo,774.97,18.0
+Mapfre Perú Vida,Suplantación De Identidad,Crítico,2.08,463.0
+Secrex,Ransomware,Moderado,57395.3,77.0
+Coface,Ransomware,Bajo,6239.01,13.0
+La Positiva Vida,Fuga De Información,Alto,361745.0,197.0
+Pacífico Seguros,Ransomware,Moderado,20258.8,13.0
+Hdi Seguros,Phishing,Alto,285180.0,50.0
+Vida Cámara,Compromiso De Credenciales,Crítico,1.98,418.0
+Vida Cámara,Intrusión En Correo Corporativo,Bajo,4376.79,10.0
+Protecta Security,Ataque A Proveedor,Crítico,1.93,374.0
+Rímac Seguros,Ransomware,Crítico,1.58,350.0
+Bnp Paribas Cardif,Suplantación De Identidad,Alto,237301.0,163.0
+Crecer Seguros,Suplantación De Identidad,Bajo,5290.75,21.0
+Insur,Acceso No Autorizado,Crítico,2.02,104.0
+Interseguro,Explotación De Vulnerabilidad,Bajo,10219.3,20.0
+Avla Perú,Ransomware,Bajo,10818.8,17.0
+Mapfre Perú,Malware,Crítico,2.22,411.0
+Interseguro,Fraude Por Ingeniería Social,Crítico,958954.0,235.0
+Chubb Perú,DDoS,Crítico,1.9,250.0
+Pacífico Seguros,Fraude Por Ingeniería Social,Bajo,11468.9,24.0
+Interseguro,Malware,Bajo,8100.57,10.0
+Vida Cámara,Acceso No Autorizado,Moderado,32822.0,80.0
+Coface,Phishing,Moderado,70629.6,17.0
+Hdi Seguros,Explotación De Vulnerabilidad,Moderado,45295.5,25.0
+Bnp Paribas Cardif,Fraude Por Ingeniería Social,Moderado,32663.5,32.0
+Secrex,DDoS,Moderado,23370.1,41.0
+Avla Perú,Compromiso De Credenciales,Alto,102505.0,146.0
+Secrex,Explotación De Vulnerabilidad,Alto,176775.0,116.0
+Rímac Seguros,Explotación De Vulnerabilidad,Alto,435240.0,49.0
+Coface,Compromiso De Credenciales,Bajo,6312.61,8.0
+Interseguro,Malware,Moderado,71150.7,78.0
+Interseguro,Suplantación De Identidad,Alto,144989.0,27.0
+La Positiva Vida,Acceso No Autorizado,Alto,448509.0,143.0
+Chubb Perú,Malware,Crítico,1.23,208.0
+La Positiva Vida,Ransomware,Bajo,11982.2,4.0
+Secrex,Compromiso De Credenciales,Alto,410048.0,133.0
+Interseguro,Acceso No Autorizado,Moderado,79027.3,72.0
+Avla Perú,Suplantación De Identidad,Moderado,16643.5,62.0
+La Positiva Seguros,Acceso No Autorizado,Bajo,3208.49,9.0
+Coface,Phishing,Bajo,1957.72,14.0
+Insur,Compromiso De Credenciales,Bajo,10605.3,10.0
+Chubb Perú,Fraude Por Ingeniería Social,Bajo,4959.69,3.0
+Coface,Malware,Alto,182955.0,236.0
+Hdi Seguros,Fuga De Información,Bajo,11636.6,13.0
+Coface,Ransomware,Bajo,5452.53,5.0
+Interseguro,Ataque A Proveedor,Moderado,25967.3,80.0
+Hdi Seguros,Fraude Por Ingeniería Social,Bajo,3523.92,19.0
+Chubb Perú,Phishing,Alto,297723.0,25.0
+Bnp Paribas Cardif,Fraude Por Ingeniería Social,Moderado,15683.6,89.0
+Rímac Seguros,Explotación De Vulnerabilidad,Alto,243555.0,37.0
+Pacífico Seguros,Malware,Crítico,1.29,418.0
+Rigel Perú,Phishing,Crítico,1.85,177.0
+Bnp Paribas Cardif,Intrusión En Correo Corporativo,Bajo,4257.27,14.0
+Avla Perú,Fuga De Información,Bajo,10784.1,22.0
+Mapfre Perú,Suplantación De Identidad,Alto,296287.0,234.0
+Bnp Paribas Cardif,Fuga De Información,Alto,351186.0,54.0
+Avla Perú,Compromiso De Credenciales,Crítico,1.64,589.0
+Avla Perú,Fraude Por Ingeniería Social,Bajo,8097.73,3.0
+Hdi Seguros,Fraude Por Ingeniería Social,Moderado,37163.6,47.0
+Crecer Seguros,Phishing,Crítico,2.35,537.0
+Pacífico Seguros,Malware,Bajo,2591.16,7.0
+Rigel Perú,Malware,Moderado,67452.3,89.0
+Chubb Perú,Fuga De Información,Crítico,514720.0,184.0
+Vida Cámara,Explotación De Vulnerabilidad,Bajo,8309.21,12.0
+Hdi Seguros,Intrusión En Correo Corporativo,Bajo,1238.63,14.0
+Chubb Perú,Acceso No Autorizado,Crítico,1.98,211.0
+Bnp Paribas Cardif,Fraude Por Ingeniería Social,Bajo,6679.86,21.0
+Mapfre Perú,Ransomware,Alto,240944.0,57.0
+Avla Perú,Malware,Bajo,7778.38,19.0
+Rigel Perú,DDoS,Moderado,16074.1,62.0
+Mapfre Perú Vida,Explotación De Vulnerabilidad,Alto,399904.0,228.0
+Coface,Explotación De Vulnerabilidad,Bajo,7886.89,15.0
+Pacífico Seguros,DDoS,Bajo,11408.0,24.0
+Secrex,Suplantación De Identidad,Crítico,578755.0,583.0
+Insur,Malware,Alto,447826.0,41.0
+Rigel Perú,Ataque A Proveedor,Moderado,28830.8,50.0
+Protecta Security,Fuga De Información,Alto,381006.0,230.0
+La Positiva Seguros,Ransomware,Crítico,1.73,199.0
+Rigel Perú,Ransomware,Alto,380355.0,166.0
+Pacífico Seguros,DDoS,Alto,107765.0,187.0
+La Positiva Seguros,Suplantación De Identidad,Moderado,42059.0,40.0
+Hdi Seguros,Compromiso De Credenciales,Crítico,653677.0,448.0
+Insur,Fuga De Información,Alto,142628.0,208.0
+Mapfre Perú,Intrusión En Correo Corporativo,Moderado,67181.8,14.0
+La Positiva Seguros,DDoS,Alto,107329.0,112.0
+Secrex,Ransomware,Bajo,10391.6,24.0
+Rigel Perú,Acceso No Autorizado,Crítico,840340.0,171.0
+Pacífico Seguros,Ataque A Proveedor,Moderado,79770.9,76.0
+Bnp Paribas Cardif,Compromiso De Credenciales,Alto,198832.0,189.0
+Mapfre Perú,Acceso No Autorizado,Crítico,1.07,87.0
+Pacífico Seguros,Ataque A Proveedor,Crítico,2.32,586.0
+Vida Cámara,Compromiso De Credenciales,Moderado,52288.3,47.0
+Bnp Paribas Cardif,Acceso No Autorizado,Crítico,1.59,302.0
+Insur,Compromiso De Credenciales,Bajo,2152.19,23.0
+Crecer Seguros,Malware,Moderado,37650.3,47.0
+Rigel Perú,Phishing,Bajo,5230.39,1.0
+Interseguro,Acceso No Autorizado,Bajo,5698.49,23.0
+Crecer Seguros,Ransomware,Moderado,34665.0,91.0
+La Positiva Seguros,Ransomware,Moderado,15645.4,25.0
+Avla Perú,Fraude Por Ingeniería Social,Bajo,8407.66,4.0
+Coface,DDoS,Moderado,34967.3,79.0
+Interseguro,Fraude Por Ingeniería Social,Bajo,7837.95,3.0
+Insur,Ataque A Proveedor,Moderado,19766.0,75.0
+Mapfre Perú Vida,Suplantación De Identidad,Moderado,77052.2,67.0
+Insur,Explotación De Vulnerabilidad,Crítico,1.94,213.0
+Insur,Suplantación De Identidad,Moderado,45437.4,96.0
+Avla Perú,Acceso No Autorizado,Alto,319083.0,224.0
+Rímac Seguros,Acceso No Autorizado,Crítico,1.17,223.0
+Hdi Seguros,Malware,Bajo,7857.63,6.0
+Hdi Seguros,Malware,Alto,135211.0,120.0
+Interseguro,Suplantación De Identidad,Crítico,1.3,264.0
+Vida Cámara,Intrusión En Correo Corporativo,Bajo,9151.74,3.0
+Interseguro,Acceso No Autorizado,Moderado,64179.8,38.0
+Rímac Seguros,Suplantación De Identidad,Crítico,2.36,178.0
+Rigel Perú,Fuga De Información,Moderado,47564.4,39.0
+Mapfre Perú Vida,Malware,Crítico,1.24,654.0
+Bnp Paribas Cardif,Acceso No Autorizado,Bajo,7330.36,15.0
+La Positiva Vida,Compromiso De Credenciales,Moderado,40081.3,32.0
+Protecta Security,Malware,Moderado,43783.6,76.0
+La Positiva Seguros,Explotación De Vulnerabilidad,Crítico,998268.0,256.0
+Avla Perú,Ataque A Proveedor,Bajo,8565.24,14.0
+Insur,Fraude Por Ingeniería Social,Alto,90027.8,188.0
+Crecer Seguros,Ransomware,Crítico,549455.0,78.0
+Rigel Perú,Explotación De Vulnerabilidad,Alto,319493.0,151.0
+Mapfre Perú,Phishing,Moderado,17217.7,17.0
+Insur,Malware,Moderado,37198.8,70.0
+Insur,Intrusión En Correo Corporativo,Moderado,79304.8,19.0
+La Positiva Seguros,Compromiso De Credenciales,Moderado,24169.3,10.0
+Rigel Perú,Acceso No Autorizado,Alto,242416.0,162.0
+Mapfre Perú Vida,Explotación De Vulnerabilidad,Alto,367024.0,82.0
+Interseguro,Suplantación De Identidad,Bajo,857.44,13.0
+Vida Cámara,Suplantación De Identidad,Alto,201986.0,166.0
+La Positiva Seguros,Fuga De Información,Moderado,27923.0,79.0
+Vida Cámara,Ataque A Proveedor,Bajo,1288.0,3.0
+Vida Cámara,Fraude Por Ingeniería Social,Alto,172003.0,72.0
+Chubb Perú,DDoS,Bajo,1823.48,11.0
+Mapfre Perú Vida,Compromiso De Credenciales,Crítico,1.14,479.0
+Rímac Seguros,Suplantación De Identidad,Crítico,1.28,356.0
+La Positiva Vida,DDoS,Bajo,3656.19,21.0
+Mapfre Perú Vida,Ataque A Proveedor,Crítico,1.55,472.0
+Rigel Perú,Fraude Por Ingeniería Social,Alto,273430.0,90.0
+Avla Perú,Suplantación De Identidad,Moderado,22382.3,16.0
+Rigel Perú,Intrusión En Correo Corporativo,Moderado,52966.8,29.0
+Mapfre Perú Vida,Ransomware,Moderado,60883.1,73.0
+La Positiva Seguros,DDoS,Crítico,1.99,655.0
+Secrex,Ransomware,Bajo,7280.1,13.0
+Avla Perú,Suplantación De Identidad,Moderado,62230.7,10.0
+Bnp Paribas Cardif,Fraude Por Ingeniería Social,Crítico,1.89,174.0
+La Positiva Vida,Fraude Por Ingeniería Social,Moderado,44368.3,87.0
+Vida Cámara,Ataque A Proveedor,Alto,428395.0,63.0
+Protecta Security,Suplantación De Identidad,Alto,371786.0,32.0
+Avla Perú,Acceso No Autorizado,Crítico,1.25,451.0
+La Positiva Vida,Suplantación De Identidad,Alto,436872.0,64.0
+Coface,Acceso No Autorizado,Moderado,40547.5,13.0
+Vida Cámara,Suplantación De Identidad,Bajo,7624.79,18.0
+Avla Perú,Explotación De Vulnerabilidad,Moderado,65477.1,61.0
+La Positiva Vida,Compromiso De Credenciales,Moderado,14948.8,90.0
+Secrex,Phishing,Alto,162588.0,212.0
+Mapfre Perú Vida,Intrusión En Correo Corporativo,Bajo,4445.27,7.0
+Crecer Seguros,Acceso No Autorizado,Moderado,58057.6,28.0
+Protecta Security,Intrusión En Correo Corporativo,Crítico,2.0,377.0
+Rímac Seguros,Suplantación De Identidad,Alto,448951.0,158.0
+Rigel Perú,Acceso No Autorizado,Crítico,1.86,158.0
+Avla Perú,Explotación De Vulnerabilidad,Moderado,24297.5,94.0
+Vida Cámara,Fuga De Información,Bajo,8504.83,5.0
+Crecer Seguros,DDoS,Crítico,572258.0,386.0
+Pacífico Seguros,Acceso No Autorizado,Bajo,1815.48,7.0
+Mapfre Perú,Suplantación De Identidad,Crítico,637011.0,159.0
+Coface,Fraude Por Ingeniería Social,Bajo,11603.0,9.0
+Secrex,Phishing,Moderado,52379.2,43.0
+Mapfre Perú,Malware,Moderado,31598.8,57.0
+Vida Cámara,DDoS,Bajo,11182.2,19.0
+Protecta Security,Intrusión En Correo Corporativo,Bajo,6846.97,11.0
+Crecer Seguros,Explotación De Vulnerabilidad,Moderado,38859.9,9.0
+Insur,Ataque A Proveedor,Alto,251036.0,93.0
+Insur,Ransomware,Moderado,55853.7,48.0
+Bnp Paribas Cardif,Explotación De Vulnerabilidad,Moderado,74544.3,17.0
+Hdi Seguros,Intrusión En Correo Corporativo,Crítico,2.25,81.0
+Coface,Compromiso De Credenciales,Alto,421995.0,156.0
+Hdi Seguros,DDoS,Bajo,7160.57,18.0
+Interseguro,Intrusión En Correo Corporativo,Bajo,11016.1,23.0
+La Positiva Vida,Fuga De Información,Alto,411906.0,235.0
+Pacífico Seguros,Malware,Alto,444243.0,142.0
+Secrex,Fuga De Información,Crítico,1.54,351.0
+La Positiva Vida,Fraude Por Ingeniería Social,Crítico,1.11,361.0
+La Positiva Seguros,Suplantación De Identidad,Alto,98714.1,109.0
+Chubb Perú,Suplantación De Identidad,Alto,307948.0,137.0
+Chubb Perú,Suplantación De Identidad,Moderado,27575.3,10.0
+Rigel Perú,Compromiso De Credenciales,Bajo,6084.88,13.0
+Mapfre Perú Vida,Ataque A Proveedor,Crítico,591299.0,548.0
+Protecta Security,Intrusión En Correo Corporativo,Bajo,2460.89,21.0
+Pacífico Seguros,DDoS,Alto,398054.0,42.0
+La Positiva Seguros,DDoS,Moderado,17479.3,25.0
+Avla Perú,DDoS,Alto,279517.0,209.0
+Secrex,Explotación De Vulnerabilidad,Moderado,14968.0,66.0
+Secrex,Compromiso De Credenciales,Bajo,3351.07,4.0
+Crecer Seguros,Explotación De Vulnerabilidad,Moderado,37889.8,23.0
+La Positiva Seguros,DDoS,Bajo,1409.31,15.0
+Insur,Fuga De Información,Bajo,774.97,18.0
+Mapfre Perú Vida,Suplantación De Identidad,Crítico,2.08,463.0
+Secrex,Ransomware,Moderado,57395.3,77.0
+Coface,Ransomware,Bajo,6239.01,13.0
+La Positiva Vida,Fuga De Información,Alto,361745.0,197.0
+Pacífico Seguros,Ransomware,Moderado,20258.8,13.0
+Hdi Seguros,Phishing,Alto,285180.0,50.0
+Vida Cámara,Compromiso De Credenciales,Crítico,1.98,418.0
+Vida Cámara,Intrusión En Correo Corporativo,Bajo,4376.79,10.0
+Protecta Security,Ataque A Proveedor,Crítico,1.93,374.0
+Rímac Seguros,Ransomware,Crítico,1.58,350.0
+Bnp Paribas Cardif,Suplantación De Identidad,Alto,237301.0,163.0
+Crecer Seguros,Suplantación De Identidad,Bajo,5290.75,21.0
+Insur,Acceso No Autorizado,Crítico,2.02,104.0
+Interseguro,Explotación De Vulnerabilidad,Bajo,10219.3,20.0
+Avla Perú,Ransomware,Bajo,10818.8,17.0
+Mapfre Perú,Malware,Crítico,2.22,411.0
+Interseguro,Fraude Por Ingeniería Social,Crítico,958954.0,235.0
+Chubb Perú,DDoS,Crítico,1.9,250.0
+Pacífico Seguros,Fraude Por Ingeniería Social,Bajo,11468.9,24.0
+Interseguro,Malware,Bajo,8100.57,10.0
+Vida Cámara,Acceso No Autorizado,Moderado,32822.0,80.0
+Coface,Phishing,Moderado,70629.6,17.0
+Hdi Seguros,Explotación De Vulnerabilidad,Moderado,45295.5,25.0
+Bnp Paribas Cardif,Fraude Por Ingeniería Social,Moderado,32663.5,32.0
+Secrex,DDoS,Moderado,23370.1,41.0
+Avla Perú,Compromiso De Credenciales,Alto,102505.0,146.0
+Secrex,Explotación De Vulnerabilidad,Alto,176775.0,116.0
+Rímac Seguros,Explotación De Vulnerabilidad,Alto,435240.0,49.0
+Coface,Compromiso De Credenciales,Bajo,6312.61,8.0
+Interseguro,Malware,Moderado,71150.7,78.0
+Interseguro,Suplantación De Identidad,Alto,144989.0,27.0
+La Positiva Vida,Acceso No Autorizado,Alto,448509.0,143.0
+Chubb Perú,Malware,Crítico,1.23,208.0
+La Positiva Vida,Ransomware,Bajo,11982.2,4.0
+Secrex,Compromiso De Credenciales,Alto,410048.0,133.0
+Interseguro,Acceso No Autorizado,Moderado,79027.3,72.0
+Avla Perú,Suplantación De Identidad,Moderado,16643.5,62.0
+La Positiva Seguros,Acceso No Autorizado,Bajo,3208.49,9.0
+Coface,Phishing,Bajo,1957.72,14.0
+Insur,Compromiso De Credenciales,Bajo,10605.3,10.0
+Chubb Perú,Fraude Por Ingeniería Social,Bajo,4959.69,3.0
+Coface,Malware,Alto,182955.0,236.0
+Hdi Seguros,Fuga De Información,Bajo,11636.6,13.0
+Coface,Ransomware,Bajo,5452.53,5.0
+Interseguro,Ataque A Proveedor,Moderado,25967.3,80.0
+Hdi Seguros,Fraude Por Ingeniería Social,Bajo,3523.92,19.0
+Chubb Perú,Phishing,Alto,297723.0,25.0
+Bnp Paribas Cardif,Fraude Por Ingeniería Social,Moderado,15683.6,89.0
+Rímac Seguros,Explotación De Vulnerabilidad,Alto,243555.0,37.0
+Pacífico Seguros,Malware,Crítico,1.29,418.0
+Rigel Perú,Phishing,Crítico,1.85,177.0
+Bnp Paribas Cardif,Intrusión En Correo Corporativo,Bajo,4257.27,14.0
+Avla Perú,Fuga De Información,Bajo,10784.1,22.0
+Mapfre Perú,Suplantación De Identidad,Alto,296287.0,234.0
+Bnp Paribas Cardif,Fuga De Información,Alto,351186.0,54.0
+Avla Perú,Compromiso De Credenciales,Crítico,1.64,589.0
+Avla Perú,Fraude Por Ingeniería Social,Bajo,8097.73,3.0
+Hdi Seguros,Fraude Por Ingeniería Social,Moderado,37163.6,47.0
+Crecer Seguros,Phishing,Crítico,2.35,537.0
+Pacífico Seguros,Malware,Bajo,2591.16,7.0
+Rigel Perú,Malware,Moderado,67452.3,89.0
+Chubb Perú,Fuga De Información,Crítico,514720.0,184.0
+Vida Cámara,Explotación De Vulnerabilidad,Bajo,8309.21,12.0
+Hdi Seguros,Intrusión En Correo Corporativo,Bajo,1238.63,14.0
+Chubb Perú,Acceso No Autorizado,Crítico,1.98,211.0
+Bnp Paribas Cardif,Fraude Por Ingeniería Social,Bajo,6679.86,21.0
+Mapfre Perú,Ransomware,Alto,240944.0,57.0
+Avla Perú,Malware,Bajo,7778.38,19.0
+Rigel Perú,DDoS,Moderado,16074.1,62.0
+Mapfre Perú Vida,Explotación De Vulnerabilidad,Alto,399904.0,228.0
+Coface,Explotación De Vulnerabilidad,Bajo,7886.89,15.0
+Pacífico Seguros,DDoS,Bajo,11408.0,24.0
+Secrex,Suplantación De Identidad,Crítico,578755.0,583.0
+Insur,Malware,Alto,447826.0,41.0
+Rigel Perú,Ataque A Proveedor,Moderado,28830.8,50.0
+Protecta Security,Fuga De Información,Alto,381006.0,230.0
+La Positiva Seguros,Ransomware,Crítico,1.73,199.0
+Rigel Perú,Ransomware,Alto,380355.0,166.0
+Pacífico Seguros,DDoS,Alto,107765.0,187.0
+La Positiva Seguros,Suplantación De Identidad,Moderado,42059.0,40.0
+Hdi Seguros,Compromiso De Credenciales,Crítico,653677.0,448.0
+Insur,Fuga De Información,Alto,142628.0,208.0
+Mapfre Perú,Intrusión En Correo Corporativo,Moderado,67181.8,14.0
+La Positiva Seguros,DDoS,Alto,107329.0,112.0
+Secrex,Ransomware,Bajo,10391.6,24.0
+Rigel Perú,Acceso No Autorizado,Crítico,840340.0,171.0
+Pacífico Seguros,Ataque A Proveedor,Moderado,79770.9,76.0
+Bnp Paribas Cardif,Compromiso De Credenciales,Alto,198832.0,189.0
+Mapfre Perú,Acceso No Autorizado,Crítico,1.07,87.0
+Pacífico Seguros,Ataque A Proveedor,Crítico,2.32,586.0
+Vida Cámara,Compromiso De Credenciales,Moderado,52288.3,47.0
+Bnp Paribas Cardif,Acceso No Autorizado,Crítico,1.59,302.0
+Insur,Compromiso De Credenciales,Bajo,2152.19,23.0
+Crecer Seguros,Malware,Moderado,37650.3,47.0
+Rigel Perú,Phishing,Bajo,5230.39,1.0
+Interseguro,Acceso No Autorizado,Bajo,5698.49,23.0
+Crecer Seguros,Ransomware,Moderado,34665.0,91.0
+La Positiva Seguros,Ransomware,Moderado,15645.4,25.0
+Avla Perú,Fraude Por Ingeniería Social,Bajo,8407.66,4.0
+Coface,DDoS,Moderado,34967.3,79.0
+Interseguro,Fraude Por Ingeniería Social,Bajo,7837.95,3.0
+Insur,Ataque A Proveedor,Moderado,19766.0,75.0
+Mapfre Perú Vida,Suplantación De Identidad,Moderado,77052.2,67.0
+Insur,Explotación De Vulnerabilidad,Crítico,1.94,213.0
+Insur,Suplantación De Identidad,Moderado,45437.4,96.0
+Avla Perú,Acceso No Autorizado,Alto,319083.0,224.0
+Rímac Seguros,Acceso No Autorizado,Crítico,1.17,223.0
+Hdi Seguros,Malware,Bajo,7857.63,6.0
+Hdi Seguros,Malware,Alto,135211.0,120.0
+Interseguro,Suplantación De Identidad,Crítico,1.3,264.0
+Vida Cámara,Intrusión En Correo Corporativo,Bajo,9151.74,3.0
+Interseguro,Acceso No Autorizado,Moderado,64179.8,38.0
+Rímac Seguros,Suplantación De Identidad,Crítico,2.36,178.0
+Rigel Perú,Fuga De Información,Moderado,47564.4,39.0
+Mapfre Perú Vida,Malware,Crítico,1.24,654.0
+Bnp Paribas Cardif,Acceso No Autorizado,Bajo,7330.36,15.0
+La Positiva Vida,Compromiso De Credenciales,Moderado,40081.3,32.0
+Protecta Security,Malware,Moderado,43783.6,76.0
+La Positiva Seguros,Explotación De Vulnerabilidad,Crítico,998268.0,256.0
+Avla Perú,Ataque A Proveedor,Bajo,8565.24,14.0
+Insur,Fraude Por Ingeniería Social,Alto,90027.8,188.0
+Crecer Seguros,Ransomware,Crítico,549455.0,78.0
+Rigel Perú,Explotación De Vulnerabilidad,Alto,319493.0,151.0
+Mapfre Perú,Phishing,Moderado,17217.7,17.0
+Insur,Malware,Moderado,37198.8,70.0
+Insur,Intrusión En Correo Corporativo,Moderado,79304.8,19.0
+La Positiva Seguros,Compromiso De Credenciales,Moderado,24169.3,10.0
+Rigel Perú,Acceso No Autorizado,Alto,242416.0,162.0
+Mapfre Perú Vida,Explotación De Vulnerabilidad,Alto,367024.0,82.0
+Interseguro,Suplantación De Identidad,Bajo,857.44,13.0
+Vida Cámara,Suplantación De Identidad,Alto,201986.0,166.0
+La Positiva Seguros,Fuga De Información,Moderado,27923.0,79.0
+Vida Cámara,Ataque A Proveedor,Bajo,1288.0,3.0
+Vida Cámara,Fraude Por Ingeniería Social,Alto,172003.0,72.0
+Chubb Perú,DDoS,Bajo,1823.48,11.0
+Mapfre Perú Vida,Compromiso De Credenciales,Crítico,1.14,479.0
+Rímac Seguros,Suplantación De Identidad,Crítico,1.28,356.0
+La Positiva Vida,DDoS,Bajo,3656.19,21.0
+Mapfre Perú Vida,Ataque A Proveedor,Crítico,1.55,472.0
+Rigel Perú,Fraude Por Ingeniería Social,Alto,273430.0,90.0
+Avla Perú,Suplantación De Identidad,Moderado,22382.3,16.0
+Rigel Perú,Intrusión En Correo Corporativo,Moderado,52966.8,29.0
+Mapfre Perú Vida,Ransomware,Moderado,60883.1,73.0
+La Positiva Seguros,DDoS,Crítico,1.99,655.0
+Secrex,Ransomware,Bajo,7280.1,13.0
+Avla Perú,Suplantación De Identidad,Moderado,62230.7,10.0
+Bnp Paribas Cardif,Fraude Por Ingeniería Social,Crítico,1.89,174.0
+La Positiva Vida,Fraude Por Ingeniería Social,Moderado,44368.3,87.0
+Vida Cámara,Ataque A Proveedor,Alto,428395.0,63.0
+Protecta Security,Suplantación De Identidad,Alto,371786.0,32.0
+Avla Perú,Acceso No Autorizado,Crítico,1.25,451.0
+La Positiva Vida,Suplantación De Identidad,Alto,436872.0,64.0
+Coface,Acceso No Autorizado,Moderado,40547.5,13.0
+Vida Cámara,Suplantación De Identidad,Bajo,7624.79,18.0
+Avla Perú,Explotación De Vulnerabilidad,Moderado,65477.1,61.0
+La Positiva Vida,Compromiso De Credenciales,Moderado,14948.8,90.0
+Secrex,Phishing,Alto,162588.0,212.0
+Mapfre Perú Vida,Intrusión En Correo Corporativo,Bajo,4445.27,7.0
+Crecer Seguros,Acceso No Autorizado,Moderado,58057.6,28.0
+Protecta Security,Intrusión En Correo Corporativo,Crítico,2.0,377.0
+Rímac Seguros,Suplantación De Identidad,Alto,448951.0,158.0
+Rigel Perú,Acceso No Autorizado,Crítico,1.86,158.0
+Avla Perú,Explotación De Vulnerabilidad,Moderado,24297.5,94.0
+Vida Cámara,Fuga De Información,Bajo,8504.83,5.0
+Crecer Seguros,DDoS,Crítico,572258.0,386.0
+Pacífico Seguros,Acceso No Autorizado,Bajo,1815.48,7.0
+Mapfre Perú,Suplantación De Identidad,Crítico,637011.0,159.0
+Coface,Fraude Por Ingeniería Social,Bajo,11603.0,9.0
+Secrex,Phishing,Moderado,52379.2,43.0
+Mapfre Perú,Malware,Moderado,31598.8,57.0
+Vida Cámara,DDoS,Bajo,11182.2,19.0
+Protecta Security,Intrusión En Correo Corporativo,Bajo,6846.97,11.0
+Crecer Seguros,Explotación De Vulnerabilidad,Moderado,38859.9,9.0
+Insur,Ataque A Proveedor,Alto,251036.0,93.0
+Insur,Ransomware,Moderado,55853.7,48.0
+Bnp Paribas Cardif,Explotación De Vulnerabilidad,Moderado,74544.3,17.0
+Hdi Seguros,Intrusión En Correo Corporativo,Crítico,2.25,81.0
+Coface,Compromiso De Credenciales,Alto,421995.0,156.0
+Hdi Seguros,DDoS,Bajo,7160.57,18.0
+Interseguro,Intrusión En Correo Corporativo,Bajo,11016.1,23.0
+La Positiva Vida,Fuga De Información,Alto,411906.0,235.0
+Pacífico Seguros,Malware,Alto,444243.0,142.0
+Secrex,Fuga De Información,Crítico,1.54,351.0
+La Positiva Vida,Fraude Por Ingeniería Social,Crítico,1.11,361.0
+La Positiva Seguros,Suplantación De Identidad,Alto,98714.1,109.0
+Chubb Perú,Suplantación De Identidad,Alto,307948.0,137.0
+Chubb Perú,Suplantación De Identidad,Moderado,27575.3,10.0
+Rigel Perú,Compromiso De Credenciales,Bajo,6084.88,13.0
+Mapfre Perú Vida,Ataque A Proveedor,Crítico,591299.0,548.0
+Protecta Security,Intrusión En Correo Corporativo,Bajo,2460.89,21.0
+Pacífico Seguros,DDoS,Alto,398054.0,42.0
+La Positiva Seguros,DDoS,Moderado,17479.3,25.0
+Avla Perú,DDoS,Alto,279517.0,209.0
+Secrex,Explotación De Vulnerabilidad,Moderado,14968.0,66.0
+Secrex,Compromiso De Credenciales,Bajo,3351.07,4.0
+Crecer Seguros,Explotación De Vulnerabilidad,Moderado,37889.8,23.0
+La Positiva Seguros,DDoS,Bajo,1409.31,15.0
+Insur,Fuga De Información,Bajo,774.97,18.0
+Mapfre Perú Vida,Suplantación De Identidad,Crítico,2.08,463.0
+Secrex,Ransomware,Moderado,57395.3,77.0
+Coface,Ransomware,Bajo,6239.01,13.0
+La Positiva Vida,Fuga De Información,Alto,361745.0,197.0
+Pacífico Seguros,Ransomware,Moderado,20258.8,13.0
+Hdi Seguros,Phishing,Alto,285180.0,50.0
+Vida Cámara,Compromiso De Credenciales,Crítico,1.98,418.0
+Vida Cámara,Intrusión En Correo Corporativo,Bajo,4376.79,10.0
+Protecta Security,Ataque A Proveedor,Crítico,1.93,374.0
+Rímac Seguros,Ransomware,Crítico,1.58,350.0
+Bnp Paribas Cardif,Suplantación De Identidad,Alto,237301.0,163.0
+Crecer Seguros,Suplantación De Identidad,Bajo,5290.75,21.0
+Insur,Acceso No Autorizado,Crítico,2.02,104.0
+Interseguro,Explotación De Vulnerabilidad,Bajo,10219.3,20.0
+Avla Perú,Ransomware,Bajo,10818.8,17.0
+Mapfre Perú,Malware,Crítico,2.22,411.0
+Interseguro,Fraude Por Ingeniería Social,Crítico,958954.0,235.0
+Chubb Perú,DDoS,Crítico,1.9,250.0
+Pacífico Seguros,Fraude Por Ingeniería Social,Bajo,11468.9,24.0
+Interseguro,Malware,Bajo,8100.57,10.0
+Vida Cámara,Acceso No Autorizado,Moderado,32822.0,80.0
+Coface,Phishing,Moderado,70629.6,17.0
+Hdi Seguros,Explotación De Vulnerabilidad,Moderado,45295.5,25.0
+Bnp Paribas Cardif,Fraude Por Ingeniería Social,Moderado,32663.5,32.0
+Secrex,DDoS,Moderado,23370.1,41.0
+Avla Perú,Compromiso De Credenciales,Alto,102505.0,146.0
+Secrex,Explotación De Vulnerabilidad,Alto,176775.0,116.0
+Rímac Seguros,Explotación De Vulnerabilidad,Alto,435240.0,49.0
+Coface,Compromiso De Credenciales,Bajo,6312.61,8.0
+Interseguro,Malware,Moderado,71150.7,78.0
+Interseguro,Suplantación De Identidad,Alto,144989.0,27.0
+La Positiva Vida,Acceso No Autorizado,Alto,448509.0,143.0
+Chubb Perú,Malware,Crítico,1.23,208.0
+La Positiva Vida,Ransomware,Bajo,11982.2,4.0
+Secrex,Compromiso De Credenciales,Alto,410048.0,133.0
+Interseguro,Acceso No Autorizado,Moderado,79027.3,72.0
+Avla Perú,Suplantación De Identidad,Moderado,16643.5,62.0
+La Positiva Seguros,Acceso No Autorizado,Bajo,3208.49,9.0
+Coface,Phishing,Bajo,1957.72,14.0
+Insur,Compromiso De Credenciales,Bajo,10605.3,10.0
+Chubb Perú,Fraude Por Ingeniería Social,Bajo,4959.69,3.0
+Coface,Malware,Alto,182955.0,236.0
+Hdi Seguros,Fuga De Información,Bajo,11636.6,13.0
+Coface,Ransomware,Bajo,5452.53,5.0
+Interseguro,Ataque A Proveedor,Moderado,25967.3,80.0
+Hdi Seguros,Fraude Por Ingeniería Social,Bajo,3523.92,19.0
+Chubb Perú,Phishing,Alto,297723.0,25.0
+Bnp Paribas Cardif,Fraude Por Ingeniería Social,Moderado,15683.6,89.0
+Rímac Seguros,Explotación De Vulnerabilidad,Alto,243555.0,37.0
+Pacífico Seguros,Malware,Crítico,1.29,418.0
+Rigel Perú,Phishing,Crítico,1.85,177.0
+Bnp Paribas Cardif,Intrusión En Correo Corporativo,Bajo,4257.27,14.0
+Avla Perú,Fuga De Información,Bajo,10784.1,22.0
+Mapfre Perú,Suplantación De Identidad,Alto,296287.0,234.0
+Bnp Paribas Cardif,Fuga De Información,Alto,351186.0,54.0
+Avla Perú,Compromiso De Credenciales,Crítico,1.64,589.0
+Avla Perú,Fraude Por Ingeniería Social,Bajo,8097.73,3.0
+Hdi Seguros,Fraude Por Ingeniería Social,Moderado,37163.6,47.0
+Crecer Seguros,Phishing,Crítico,2.35,537.0
+Pacífico Seguros,Malware,Bajo,2591.16,7.0
+Rigel Perú,Malware,Moderado,67452.3,89.0
+Chubb Perú,Fuga De Información,Crítico,514720.0,184.0
+Vida Cámara,Explotación De Vulnerabilidad,Bajo,8309.21,12.0
+Hdi Seguros,Intrusión En Correo Corporativo,Bajo,1238.63,14.0
+Chubb Perú,Acceso No Autorizado,Crítico,1.98,211.0
+Bnp Paribas Cardif,Fraude Por Ingeniería Social,Bajo,6679.86,21.0
+Mapfre Perú,Ransomware,Alto,240944.0,57.0
+Avla Perú,Malware,Bajo,7778.38,19.0
+Rigel Perú,DDoS,Moderado,16074.1,62.0
+Mapfre Perú Vida,Explotación De Vulnerabilidad,Alto,399904.0,228.0
+Coface,Explotación De Vulnerabilidad,Bajo,7886.89,15.0
+Pacífico Seguros,DDoS,Bajo,11408.0,24.0
+Secrex,Suplantación De Identidad,Crítico,578755.0,583.0
+Insur,Malware,Alto,447826.0,41.0
+Rigel Perú,Ataque A Proveedor,Moderado,28830.8,50.0
+Protecta Security,Fuga De Información,Alto,381006.0,230.0
+La Positiva Seguros,Ransomware,Crítico,1.73,199.0
+Rigel Perú,Ransomware,Alto,380355.0,166.0
+Pacífico Seguros,DDoS,Alto,107765.0,187.0
+La Positiva Seguros,Suplantación De Identidad,Moderado,42059.0,40.0
+Hdi Seguros,Compromiso De Credenciales,Crítico,653677.0,448.0
+Insur,Fuga De Información,Alto,142628.0,208.0
+Mapfre Perú,Intrusión En Correo Corporativo,Moderado,67181.8,14.0
+La Positiva Seguros,DDoS,Alto,107329.0,112.0
+Secrex,Ransomware,Bajo,10391.6,24.0
+Rigel Perú,Acceso No Autorizado,Crítico,840340.0,171.0
+Pacífico Seguros,Ataque A Proveedor,Moderado,79770.9,76.0
+Bnp Paribas Cardif,Compromiso De Credenciales,Alto,198832.0,189.0
+Mapfre Perú,Acceso No Autorizado,Crítico,1.07,87.0
+Pacífico Seguros,Ataque A Proveedor,Crítico,2.32,586.0
+Vida Cámara,Compromiso De Credenciales,Moderado,52288.3,47.0
+Bnp Paribas Cardif,Acceso No Autorizado,Crítico,1.59,302.0
+Insur,Compromiso De Credenciales,Bajo,2152.19,23.0
+Crecer Seguros,Malware,Moderado,37650.3,47.0
+Rigel Perú,Phishing,Bajo,5230.39,1.0
+Interseguro,Acceso No Autorizado,Bajo,5698.49,23.0
+Crecer Seguros,Ransomware,Moderado,34665.0,91.0
+La Positiva Seguros,Ransomware,Moderado,15645.4,25.0
+Avla Perú,Fraude Por Ingeniería Social,Bajo,8407.66,4.0
+Coface,DDoS,Moderado,34967.3,79.0
+Interseguro,Fraude Por Ingeniería Social,Bajo,7837.95,3.0
+Insur,Ataque A Proveedor,Moderado,19766.0,75.0
+Mapfre Perú Vida,Suplantación De Identidad,Moderado,77052.2,67.0
+Insur,Explotación De Vulnerabilidad,Crítico,1.94,213.0
+Insur,Suplantación De Identidad,Moderado,45437.4,96.0
+Avla Perú,Acceso No Autorizado,Alto,319083.0,224.0
+Rímac Seguros,Acceso No Autorizado,Crítico,1.17,223.0
+Hdi Seguros,Malware,Bajo,7857.63,6.0
+Hdi Seguros,Malware,Alto,135211.0,120.0
+Interseguro,Suplantación De Identidad,Crítico,1.3,264.0
+Vida Cámara,Intrusión En Correo Corporativo,Bajo,9151.74,3.0
+Interseguro,Acceso No Autorizado,Moderado,64179.8,38.0
+Rímac Seguros,Suplantación De Identidad,Crítico,2.36,178.0
+Rigel Perú,Fuga De Información,Moderado,47564.4,39.0
+Mapfre Perú Vida,Malware,Crítico,1.24,654.0
+Bnp Paribas Cardif,Acceso No Autorizado,Bajo,7330.36,15.0
+La Positiva Vida,Compromiso De Credenciales,Moderado,40081.3,32.0
+Protecta Security,Malware,Moderado,43783.6,76.0
+La Positiva Seguros,Explotación De Vulnerabilidad,Crítico,998268.0,256.0
+Avla Perú,Ataque A Proveedor,Bajo,8565.24,14.0
+Insur,Fraude Por Ingeniería Social,Alto,90027.8,188.0
+Crecer Seguros,Ransomware,Crítico,549455.0,78.0
+Rigel Perú,Explotación De Vulnerabilidad,Alto,319493.0,151.0
+Mapfre Perú,Phishing,Moderado,17217.7,17.0
+Insur,Malware,Moderado,37198.8,70.0
+Insur,Intrusión En Correo Corporativo,Moderado,79304.8,19.0
+La Positiva Seguros,Compromiso De Credenciales,Moderado,24169.3,10.0
+Rigel Perú,Acceso No Autorizado,Alto,242416.0,162.0
+Mapfre Perú Vida,Explotación De Vulnerabilidad,Alto,367024.0,82.0
+Interseguro,Suplantación De Identidad,Bajo,857.44,13.0
+Vida Cámara,Suplantación De Identidad,Alto,201986.0,166.0
+La Positiva Seguros,Fuga De Información,Moderado,27923.0,79.0
+Vida Cámara,Ataque A Proveedor,Bajo,1288.0,3.0
+Vida Cámara,Fraude Por Ingeniería Social,Alto,172003.0,72.0
+Chubb Perú,DDoS,Bajo,1823.48,11.0
+Mapfre Perú Vida,Compromiso De Credenciales,Crítico,1.14,479.0
+Rímac Seguros,Suplantación De Identidad,Crítico,1.28,356.0
+La Positiva Vida,DDoS,Bajo,3656.19,21.0
+Mapfre Perú Vida,Ataque A Proveedor,Crítico,1.55,472.0
+Rigel Perú,Fraude Por Ingeniería Social,Alto,273430.0,90.0
+Avla Perú,Suplantación De Identidad,Moderado,22382.3,16.0
+Rigel Perú,Intrusión En Correo Corporativo,Moderado,52966.8,29.0
+Mapfre Perú Vida,Ransomware,Moderado,60883.1,73.0
+La Positiva Seguros,DDoS,Crítico,1.99,655.0
+Secrex,Ransomware,Bajo,7280.1,13.0
+Avla Perú,Suplantación De Identidad,Moderado,62230.7,10.0
+Bnp Paribas Cardif,Fraude Por Ingeniería Social,Crítico,1.89,174.0
+La Positiva Vida,Fraude Por Ingeniería Social,Moderado,44368.3,87.0
+Vida Cámara,Ataque A Proveedor,Alto,428395.0,63.0
+Protecta Security,Suplantación De Identidad,Alto,371786.0,32.0
+Avla Perú,Acceso No Autorizado,Crítico,1.25,451.0
+La Positiva Vida,Suplantación De Identidad,Alto,436872.0,64.0
+Coface,Acceso No Autorizado,Moderado,40547.5,13.0
+Vida Cámara,Suplantación De Identidad,Bajo,7624.79,18.0
+Avla Perú,Explotación De Vulnerabilidad,Moderado,65477.1,61.0
+La Positiva Vida,Compromiso De Credenciales,Moderado,14948.8,90.0
+Secrex,Phishing,Alto,162588.0,212.0
+Mapfre Perú Vida,Intrusión En Correo Corporativo,Bajo,4445.27,7.0
+Crecer Seguros,Acceso No Autorizado,Moderado,58057.6,28.0
+Protecta Security,Intrusión En Correo Corporativo,Crítico,2.0,377.0
+Rímac Seguros,Suplantación De Identidad,Alto,448951.0,158.0
+Rigel Perú,Acceso No Autorizado,Crítico,1.86,158.0
+Avla Perú,Explotación De Vulnerabilidad,Moderado,24297.5,94.0
+Vida Cámara,Fuga De Información,Bajo,8504.83,5.0
+Crecer Seguros,DDoS,Crítico,572258.0,386.0
+Pacífico Seguros,Acceso No Autorizado,Bajo,1815.48,7.0
+Mapfre Perú,Suplantación De Identidad,Crítico,637011.0,159.0
+Coface,Fraude Por Ingeniería Social,Bajo,11603.0,9.0
+Secrex,Phishing,Moderado,52379.2,43.0
+Mapfre Perú,Malware,Moderado,31598.8,57.0
+Vida Cámara,DDoS,Bajo,11182.2,19.0
+Protecta Security,Intrusión En Correo Corporativo,Bajo,6846.97,11.0
+Crecer Seguros,Explotación De Vulnerabilidad,Moderado,38859.9,9.0
+Insur,Ataque A Proveedor,Alto,251036.0,93.0
+Insur,Ransomware,Moderado,55853.7,48.0
+Bnp Paribas Cardif,Explotación De Vulnerabilidad,Moderado,74544.3,17.0
+Hdi Seguros,Intrusión En Correo Corporativo,Crítico,2.25,81.0
+Coface,Compromiso De Credenciales,Alto,421995.0,156.0
+Hdi Seguros,DDoS,Bajo,7160.57,18.0
+Interseguro,Intrusión En Correo Corporativo,Bajo,11016.1,23.0
+La Positiva Vida,Fuga De Información,Alto,411906.0,235.0
+Pacífico Seguros,Malware,Alto,444243.0,142.0
+Secrex,Fuga De Información,Crítico,1.54,351.0
+La Positiva Vida,Fraude Por Ingeniería Social,Crítico,1.11,361.0
+La Positiva Seguros,Suplantación De Identidad,Alto,98714.1,109.0
+Chubb Perú,Suplantación De Identidad,Alto,307948.0,137.0
+Chubb Perú,Suplantación De Identidad,Moderado,27575.3,10.0
+Rigel Perú,Compromiso De Credenciales,Bajo,6084.88,13.0
+Mapfre Perú Vida,Ataque A Proveedor,Crítico,591299.0,548.0
+Protecta Security,Intrusión En Correo Corporativo,Bajo,2460.89,21.0
+Pacífico Seguros,DDoS,Alto,398054.0,42.0
+La Positiva Seguros,DDoS,Moderado,17479.3,25.0
+Avla Perú,DDoS,Alto,279517.0,209.0
+Secrex,Explotación De Vulnerabilidad,Moderado,14968.0,66.0
+Secrex,Compromiso De Credenciales,Bajo,3351.07,4.0
+Crecer Seguros,Explotación De Vulnerabilidad,Moderado,37889.8,23.0
+La Positiva Seguros,DDoS,Bajo,1409.31,15.0
+Insur,Fuga De Información,Bajo,774.97,18.0
+Mapfre Perú Vida,Suplantación De Identidad,Crítico,2.08,463.0
+Secrex,Ransomware,Moderado,57395.3,77.0
+Coface,Ransomware,Bajo,6239.01,13.0
+La Positiva Vida,Fuga De Información,Alto,361745.0,197.0
+Pacífico Seguros,Ransomware,Moderado,20258.8,13.0
+Hdi Seguros,Phishing,Alto,285180.0,50.0
+Vida Cámara,Compromiso De Credenciales,Crítico,1.98,418.0
+Vida Cámara,Intrusión En Correo Corporativo,Bajo,4376.79,10.0
+Protecta Security,Ataque A Proveedor,Crítico,1.93,374.0
+Rímac Seguros,Ransomware,Crítico,1.58,350.0
+Bnp Paribas Cardif,Suplantación De Identidad,Alto,237301.0,163.0
+Crecer Seguros,Suplantación De Identidad,Bajo,5290.75,21.0
+Insur,Acceso No Autorizado,Crítico,2.02,104.0
+Interseguro,Explotación De Vulnerabilidad,Bajo,10219.3,20.0
+Avla Perú,Ransomware,Bajo,10818.8,17.0
+Mapfre Perú,Malware,Crítico,2.22,411.0
+Interseguro,Fraude Por Ingeniería Social,Crítico,958954.0,235.0
+Chubb Perú,DDoS,Crítico,1.9,250.0
+Pacífico Seguros,Fraude Por Ingeniería Social,Bajo,11468.9,24.0
+Interseguro,Malware,Bajo,8100.57,10.0
+Vida Cámara,Acceso No Autorizado,Moderado,32822.0,80.0
+Coface,Phishing,Moderado,70629.6,17.0
+Hdi Seguros,Explotación De Vulnerabilidad,Moderado,45295.5,25.0
+Bnp Paribas Cardif,Fraude Por Ingeniería Social,Moderado,32663.5,32.0
+Secrex,DDoS,Moderado,23370.1,41.0
+Avla Perú,Compromiso De Credenciales,Alto,102505.0,146.0
+Secrex,Explotación De Vulnerabilidad,Alto,176775.0,116.0
+Rímac Seguros,Explotación De Vulnerabilidad,Alto,435240.0,49.0
+Coface,Compromiso De Credenciales,Bajo,6312.61,8.0
+Interseguro,Malware,Moderado,71150.7,78.0
+Interseguro,Suplantación De Identidad,Alto,144989.0,27.0
+La Positiva Vida,Acceso No Autorizado,Alto,448509.0,143.0
+Chubb Perú,Malware,Crítico,1.23,208.0
+La Positiva Vida,Ransomware,Bajo,11982.2,4.0
+Secrex,Compromiso De Credenciales,Alto,410048.0,133.0
+Interseguro,Acceso No Autorizado,Moderado,79027.3,72.0
+Avla Perú,Suplantación De Identidad,Moderado,16643.5,62.0
+La Positiva Seguros,Acceso No Autorizado,Bajo,3208.49,9.0
+Coface,Phishing,Bajo,1957.72,14.0
+Insur,Compromiso De Credenciales,Bajo,10605.3,10.0
+Chubb Perú,Fraude Por Ingeniería Social,Bajo,4959.69,3.0
+Coface,Malware,Alto,182955.0,236.0
+Hdi Seguros,Fuga De Información,Bajo,11636.6,13.0
+Coface,Ransomware,Bajo,5452.53,5.0
+Interseguro,Ataque A Proveedor,Moderado,25967.3,80.0
+Hdi Seguros,Fraude Por Ingeniería Social,Bajo,3523.92,19.0
+Chubb Perú,Phishing,Alto,297723.0,25.0
+Bnp Paribas Cardif,Fraude Por Ingeniería Social,Moderado,15683.6,89.0
+Rímac Seguros,Explotación De Vulnerabilidad,Alto,243555.0,37.0
+Pacífico Seguros,Malware,Crítico,1.29,418.0
+Rigel Perú,Phishing,Crítico,1.85,177.0
+Bnp Paribas Cardif,Intrusión En Correo Corporativo,Bajo,4257.27,14.0
+Avla Perú,Fuga De Información,Bajo,10784.1,22.0
+Mapfre Perú,Suplantación De Identidad,Alto,296287.0,234.0
+Bnp Paribas Cardif,Fuga De Información,Alto,351186.0,54.0
+Avla Perú,Compromiso De Credenciales,Crítico,1.64,589.0
+Avla Perú,Fraude Por Ingeniería Social,Bajo,8097.73,3.0
+Hdi Seguros,Fraude Por Ingeniería Social,Moderado,37163.6,47.0
+Crecer Seguros,Phishing,Crítico,2.35,537.0
+Pacífico Seguros,Malware,Bajo,2591.16,7.0
+Rigel Perú,Malware,Moderado,67452.3,89.0
+Chubb Perú,Fuga De Información,Crítico,514720.0,184.0
+Vida Cámara,Explotación De Vulnerabilidad,Bajo,8309.21,12.0
+Hdi Seguros,Intrusión En Correo Corporativo,Bajo,1238.63,14.0
+Chubb Perú,Acceso No Autorizado,Crítico,1.98,211.0
+Bnp Paribas Cardif,Fraude Por Ingeniería Social,Bajo,6679.86,21.0
+Mapfre Perú,Ransomware,Alto,240944.0,57.0
+Avla Perú,Malware,Bajo,7778.38,19.0
+Rigel Perú,DDoS,Moderado,16074.1,62.0
+Mapfre Perú Vida,Explotación De Vulnerabilidad,Alto,399904.0,228.0
+Coface,Explotación De Vulnerabilidad,Bajo,7886.89,15.0
+Pacífico Seguros,DDoS,Bajo,11408.0,24.0
+Secrex,Suplantación De Identidad,Crítico,578755.0,583.0
+Insur,Malware,Alto,447826.0,41.0
+Rigel Perú,Ataque A Proveedor,Moderado,28830.8,50.0
+Protecta Security,Fuga De Información,Alto,381006.0,230.0
+La Positiva Seguros,Ransomware,Crítico,1.73,199.0
+Rigel Perú,Ransomware,Alto,380355.0,166.0
+Pacífico Seguros,DDoS,Alto,107765.0,187.0
+La Positiva Seguros,Suplantación De Identidad,Moderado,42059.0,40.0
+Hdi Seguros,Compromiso De Credenciales,Crítico,653677.0,448.0
+Insur,Fuga De Información,Alto,142628.0,208.0
+Mapfre Perú,Intrusión En Correo Corporativo,Moderado,67181.8,14.0
+La Positiva Seguros,DDoS,Alto,107329.0,112.0
+Secrex,Ransomware,Bajo,10391.6,24.0
+Rigel Perú,Acceso No Autorizado,Crítico,840340.0,171.0
+Pacífico Seguros,Ataque A Proveedor,Moderado,79770.9,76.0
+Bnp Paribas Cardif,Compromiso De Credenciales,Alto,198832.0,189.0
+Mapfre Perú,Acceso No Autorizado,Crítico,1.07,87.0
+Pacífico Seguros,Ataque A Proveedor,Crítico,2.32,586.0
+Vida Cámara,Compromiso De Credenciales,Moderado,52288.3,47.0
+Bnp Paribas Cardif,Acceso No Autorizado,Crítico,1.59,302.0
+Insur,Compromiso De Credenciales,Bajo,2152.19,23.0
+Crecer Seguros,Malware,Moderado,37650.3,47.0
+Rigel Perú,Phishing,Bajo,5230.39,1.0
+Interseguro,Acceso No Autorizado,Bajo,5698.49,23.0
+Crecer Seguros,Ransomware,Moderado,34665.0,91.0
+La Positiva Seguros,Ransomware,Moderado,15645.4,25.0
+Avla Perú,Fraude Por Ingeniería Social,Bajo,8407.66,4.0
+Coface,DDoS,Moderado,34967.3,79.0
+Interseguro,Fraude Por Ingeniería Social,Bajo,7837.95,3.0
+Insur,Ataque A Proveedor,Moderado,19766.0,75.0
+Mapfre Perú Vida,Suplantación De Identidad,Moderado,77052.2,67.0
+Insur,Explotación De Vulnerabilidad,Crítico,1.94,213.0
+Insur,Suplantación De Identidad,Moderado,45437.4,96.0
+Avla Perú,Acceso No Autorizado,Alto,319083.0,224.0
+Rímac Seguros,Acceso No Autorizado,Crítico,1.17,223.0
+Hdi Seguros,Malware,Bajo,7857.63,6.0
+Hdi Seguros,Malware,Alto,135211.0,120.0
+Interseguro,Suplantación De Identidad,Crítico,1.3,264.0
+Vida Cámara,Intrusión En Correo Corporativo,Bajo,9151.74,3.0
+Interseguro,Acceso No Autorizado,Moderado,64179.8,38.0
+Rímac Seguros,Suplantación De Identidad,Crítico,2.36,178.0
+Rigel Perú,Fuga De Información,Moderado,47564.4,39.0
+Mapfre Perú Vida,Malware,Crítico,1.24,654.0
+Bnp Paribas Cardif,Acceso No Autorizado,Bajo,7330.36,15.0
+La Positiva Vida,Compromiso De Credenciales,Moderado,40081.3,32.0
+Protecta Security,Malware,Moderado,43783.6,76.0
+La Positiva Seguros,Explotación De Vulnerabilidad,Crítico,998268.0,256.0
+Avla Perú,Ataque A Proveedor,Bajo,8565.24,14.0
+Insur,Fraude Por Ingeniería Social,Alto,90027.8,188.0
+Crecer Seguros,Ransomware,Crítico,549455.0,78.0
+Rigel Perú,Explotación De Vulnerabilidad,Alto,319493.0,151.0
+Mapfre Perú,Phishing,Moderado,17217.7,17.0
+Insur,Malware,Moderado,37198.8,70.0
+Insur,Intrusión En Correo Corporativo,Moderado,79304.8,19.0
+La Positiva Seguros,Compromiso De Credenciales,Moderado,24169.3,10.0
+Rigel Perú,Acceso No Autorizado,Alto,242416.0,162.0
+Mapfre Perú Vida,Explotación De Vulnerabilidad,Alto,367024.0,82.0
+Interseguro,Suplantación De Identidad,Bajo,857.44,13.0
+Vida Cámara,Suplantación De Identidad,Alto,201986.0,166.0
+La Positiva Seguros,Fuga De Información,Moderado,27923.0,79.0
+Vida Cámara,Ataque A Proveedor,Bajo,1288.0,3.0
+Vida Cámara,Fraude Por Ingeniería Social,Alto,172003.0,72.0
+Chubb Perú,DDoS,Bajo,1823.48,11.0
+Mapfre Perú Vida,Compromiso De Credenciales,Crítico,1.14,479.0
+Rímac Seguros,Suplantación De Identidad,Crítico,1.28,356.0
+La Positiva Vida,DDoS,Bajo,3656.19,21.0
+Mapfre Perú Vida,Ataque A Proveedor,Crítico,1.55,472.0
+Rigel Perú,Fraude Por Ingeniería Social,Alto,273430.0,90.0
+Avla Perú,Suplantación De Identidad,Moderado,22382.3,16.0
+Rigel Perú,Intrusión En Correo Corporativo,Moderado,52966.8,29.0
+Mapfre Perú Vida,Ransomware,Moderado,60883.1,73.0
+La Positiva Seguros,DDoS,Crítico,1.99,655.0
+Secrex,Ransomware,Bajo,7280.1,13.0
+Avla Perú,Suplantación De Identidad,Moderado,62230.7,10.0
+Bnp Paribas Cardif,Fraude Por Ingeniería Social,Crítico,1.89,174.0
+La Positiva Vida,Fraude Por Ingeniería Social,Moderado,44368.3,87.0
+Vida Cámara,Ataque A Proveedor,Alto,428395.0,63.0
+Protecta Security,Suplantación De Identidad,Alto,371786.0,32.0
+Avla Perú,Acceso No Autorizado,Crítico,1.25,451.0
+La Positiva Vida,Suplantación De Identidad,Alto,436872.0,64.0
+Coface,Acceso No Autorizado,Moderado,40547.5,13.0
+Vida Cámara,Suplantación De Identidad,Bajo,7624.79,18.0
+Avla Perú,Explotación De Vulnerabilidad,Moderado,65477.1,61.0
+La Positiva Vida,Compromiso De Credenciales,Moderado,14948.8,90.0
+Secrex,Phishing,Alto,162588.0,212.0
+Mapfre Perú Vida,Intrusión En Correo Corporativo,Bajo,4445.27,7.0
+Crecer Seguros,Acceso No Autorizado,Moderado,58057.6,28.0
+Protecta Security,Intrusión En Correo Corporativo,Crítico,2.0,377.0
+Rímac Seguros,Suplantación De Identidad,Alto,448951.0,158.0
+Rigel Perú,Acceso No Autorizado,Crítico,1.86,158.0
+Avla Perú,Explotación De Vulnerabilidad,Moderado,24297.5,94.0
+Vida Cámara,Fuga De Información,Bajo,8504.83,5.0
+Crecer Seguros,DDoS,Crítico,572258.0,386.0
+Pacífico Seguros,Acceso No Autorizado,Bajo,1815.48,7.0
+Mapfre Perú,Suplantación De Identidad,Crítico,637011.0,159.0
+Coface,Fraude Por Ingeniería Social,Bajo,11603.0,9.0
+Secrex,Phishing,Moderado,52379.2,43.0
+Mapfre Perú,Malware,Moderado,31598.8,57.0
+Vida Cámara,DDoS,Bajo,11182.2,19.0
+Protecta Security,Intrusión En Correo Corporativo,Bajo,6846.97,11.0
+Crecer Seguros,Explotación De Vulnerabilidad,Moderado,38859.9,9.0
+Insur,Ataque A Proveedor,Alto,251036.0,93.0
+Insur,Ransomware,Moderado,55853.7,48.0
+Bnp Paribas Cardif,Explotación De Vulnerabilidad,Moderado,74544.3,17.0
+Hdi Seguros,Intrusión En Correo Corporativo,Crítico,2.25,81.0
+Coface,Compromiso De Credenciales,Alto,421995.0,156.0
+Hdi Seguros,DDoS,Bajo,7160.57,18.0
+Interseguro,Intrusión En Correo Corporativo,Bajo,11016.1,23.0
+La Positiva Vida,Fuga De Información,Alto,411906.0,235.0
+Pacífico Seguros,Malware,Alto,444243.0,142.0
+Secrex,Fuga De Información,Crítico,1.54,351.0
+La Positiva Vida,Fraude Por Ingeniería Social,Crítico,1.11,361.0
+La Positiva Seguros,Suplantación De Identidad,Alto,98714.1,109.0
+Chubb Perú,Suplantación De Identidad,Alto,307948.0,137.0
+Chubb Perú,Suplantación De Identidad,Moderado,27575.3,10.0
+Rigel Perú,Compromiso De Credenciales,Bajo,6084.88,13.0
+Mapfre Perú Vida,Ataque A Proveedor,Crítico,591299.0,548.0
+Protecta Security,Intrusión En Correo Corporativo,Bajo,2460.89,21.0
+Pacífico Seguros,DDoS,Alto,398054.0,42.0
+La Positiva Seguros,DDoS,Moderado,17479.3,25.0
+Avla Perú,DDoS,Alto,279517.0,209.0
+Secrex,Explotación De Vulnerabilidad,Moderado,14968.0,66.0
+Secrex,Compromiso De Credenciales,Bajo,3351.07,4.0
+Crecer Seguros,Explotación De Vulnerabilidad,Moderado,37889.8,23.0
+La Positiva Seguros,DDoS,Bajo,1409.31,15.0
+Insur,Fuga De Información,Bajo,774.97,18.0
+Mapfre Perú Vida,Suplantación De Identidad,Crítico,2.08,463.0
+Secrex,Ransomware,Moderado,57395.3,77.0
+Coface,Ransomware,Bajo,6239.01,13.0
+La Positiva Vida,Fuga De Información,Alto,361745.0,197.0
+Pacífico Seguros,Ransomware,Moderado,20258.8,13.0
+Hdi Seguros,Phishing,Alto,285180.0,50.0
+Vida Cámara,Compromiso De Credenciales,Crítico,1.98,418.0
+Vida Cámara,Intrusión En Correo Corporativo,Bajo,4376.79,10.0
+Protecta Security,Ataque A Proveedor,Crítico,1.93,374.0
+Rímac Seguros,Ransomware,Crítico,1.58,350.0
+Bnp Paribas Cardif,Suplantación De Identidad,Alto,237301.0,163.0
+Crecer Seguros,Suplantación De Identidad,Bajo,5290.75,21.0
+Insur,Acceso No Autorizado,Crítico,2.02,104.0
+Interseguro,Explotación De Vulnerabilidad,Bajo,10219.3,20.0
+Avla Perú,Ransomware,Bajo,10818.8,17.0
+Mapfre Perú,Malware,Crítico,2.22,411.0
+Interseguro,Fraude Por Ingeniería Social,Crítico,958954.0,235.0
+Chubb Perú,DDoS,Crítico,1.9,250.0
+Pacífico Seguros,Fraude Por Ingeniería Social,Bajo,11468.9,24.0
+Interseguro,Malware,Bajo,8100.57,10.0
+Vida Cámara,Acceso No Autorizado,Moderado,32822.0,80.0
+Coface,Phishing,Moderado,70629.6,17.0
+Hdi Seguros,Explotación De Vulnerabilidad,Moderado,45295.5,25.0
+Bnp Paribas Cardif,Fraude Por Ingeniería Social,Moderado,32663.5,32.0
+Secrex,DDoS,Moderado,23370.1,41.0
+Avla Perú,Compromiso De Credenciales,Alto,102505.0,146.0
+Secrex,Explotación De Vulnerabilidad,Alto,176775.0,116.0
+Rímac Seguros,Explotación De Vulnerabilidad,Alto,435240.0,49.0
+Coface,Compromiso De Credenciales,Bajo,6312.61,8.0
+Interseguro,Malware,Moderado,71150.7,78.0
+Interseguro,Suplantación De Identidad,Alto,144989.0,27.0
+La Positiva Vida,Acceso No Autorizado,Alto,448509.0,143.0
+Chubb Perú,Malware,Crítico,1.23,208.0
+La Positiva Vida,Ransomware,Bajo,11982.2,4.0
+Secrex,Compromiso De Credenciales,Alto,410048.0,133.0
+Interseguro,Acceso No Autorizado,Moderado,79027.3,72.0
+Avla Perú,Suplantación De Identidad,Moderado,16643.5,62.0
+La Positiva Seguros,Acceso No Autorizado,Bajo,3208.49,9.0
+Coface,Phishing,Bajo,1957.72,14.0
+Insur,Compromiso De Credenciales,Bajo,10605.3,10.0
+Chubb Perú,Fraude Por Ingeniería Social,Bajo,4959.69,3.0
+Coface,Malware,Alto,182955.0,236.0
+Hdi Seguros,Fuga De Información,Bajo,11636.6,13.0
+Coface,Ransomware,Bajo,5452.53,5.0
+Interseguro,Ataque A Proveedor,Moderado,25967.3,80.0
+Hdi Seguros,Fraude Por Ingeniería Social,Bajo,3523.92,19.0
+Chubb Perú,Phishing,Alto,297723.0,25.0
+Bnp Paribas Cardif,Fraude Por Ingeniería Social,Moderado,15683.6,89.0
+Rímac Seguros,Explotación De Vulnerabilidad,Alto,243555.0,37.0
+Pacífico Seguros,Malware,Crítico,1.29,418.0
+Rigel Perú,Phishing,Crítico,1.85,177.0
+Bnp Paribas Cardif,Intrusión En Correo Corporativo,Bajo,4257.27,14.0
+Avla Perú,Fuga De Información,Bajo,10784.1,22.0
+Mapfre Perú,Suplantación De Identidad,Alto,296287.0,234.0
+Bnp Paribas Cardif,Fuga De Información,Alto,351186.0,54.0
+Avla Perú,Compromiso De Credenciales,Crítico,1.64,589.0
+Avla Perú,Fraude Por Ingeniería Social,Bajo,8097.73,3.0
+Hdi Seguros,Fraude Por Ingeniería Social,Moderado,37163.6,47.0
+Crecer Seguros,Phishing,Crítico,2.35,537.0
+Pacífico Seguros,Malware,Bajo,2591.16,7.0
+Rigel Perú,Malware,Moderado,67452.3,89.0
+Chubb Perú,Fuga De Información,Crítico,514720.0,184.0
+Vida Cámara,Explotación De Vulnerabilidad,Bajo,8309.21,12.0
+Hdi Seguros,Intrusión En Correo Corporativo,Bajo,1238.63,14.0
+Chubb Perú,Acceso No Autorizado,Crítico,1.98,211.0
+Bnp Paribas Cardif,Fraude Por Ingeniería Social,Bajo,6679.86,21.0
+Mapfre Perú,Ransomware,Alto,240944.0,57.0
+Avla Perú,Malware,Bajo,7778.38,19.0
+Rigel Perú,DDoS,Moderado,16074.1,62.0
+Mapfre Perú Vida,Explotación De Vulnerabilidad,Alto,399904.0,228.0
+Coface,Explotación De Vulnerabilidad,Bajo,7886.89,15.0
+Pacífico Seguros,DDoS,Bajo,11408.0,24.0
+Secrex,Suplantación De Identidad,Crítico,578755.0,583.0
+Insur,Malware,Alto,447826.0,41.0
+Rigel Perú,Ataque A Proveedor,Moderado,28830.8,50.0
+Protecta Security,Fuga De Información,Alto,381006.0,230.0
+La Positiva Seguros,Ransomware,Crítico,1.73,199.0
+Rigel Perú,Ransomware,Alto,380355.0,166.0
+Pacífico Seguros,DDoS,Alto,107765.0,187.0
+La Positiva Seguros,Suplantación De Identidad,Moderado,42059.0,40.0
+Hdi Seguros,Compromiso De Credenciales,Crítico,653677.0,448.0
+Insur,Fuga De Información,Alto,142628.0,208.0
+Mapfre Perú,Intrusión En Correo Corporativo,Moderado,67181.8,14.0
+La Positiva Seguros,DDoS,Alto,107329.0,112.0
+Secrex,Ransomware,Bajo,10391.6,24.0
+Rigel Perú,Acceso No Autorizado,Crítico,840340.0,171.0
+Pacífico Seguros,Ataque A Proveedor,Moderado,79770.9,76.0
+Bnp Paribas Cardif,Compromiso De Credenciales,Alto,198832.0,189.0
+Mapfre Perú,Acceso No Autorizado,Crítico,1.07,87.0
+Pacífico Seguros,Ataque A Proveedor,Crítico,2.32,586.0
+Vida Cámara,Compromiso De Credenciales,Moderado,52288.3,47.0
+Bnp Paribas Cardif,Acceso No Autorizado,Crítico,1.59,302.0
+Insur,Compromiso De Credenciales,Bajo,2152.19,23.0
+Crecer Seguros,Malware,Moderado,37650.3,47.0
+Rigel Perú,Phishing,Bajo,5230.39,1.0
+Interseguro,Acceso No Autorizado,Bajo,5698.49,23.0
+Crecer Seguros,Ransomware,Moderado,34665.0,91.0
+La Positiva Seguros,Ransomware,Moderado,15645.4,25.0
+Avla Perú,Fraude Por Ingeniería Social,Bajo,8407.66,4.0
+Coface,DDoS,Moderado,34967.3,79.0
+Interseguro,Fraude Por Ingeniería Social,Bajo,7837.95,3.0
+Insur,Ataque A Proveedor,Moderado,19766.0,75.0
+Mapfre Perú Vida,Suplantación De Identidad,Moderado,77052.2,67.0
+Insur,Explotación De Vulnerabilidad,Crítico,1.94,213.0
+Insur,Suplantación De Identidad,Moderado,45437.4,96.0
+Avla Perú,Acceso No Autorizado,Alto,319083.0,224.0
+Rímac Seguros,Acceso No Autorizado,Crítico,1.17,223.0
+Hdi Seguros,Malware,Bajo,7857.63,6.0
+Hdi Seguros,Malware,Alto,135211.0,120.0
+Interseguro,Suplantación De Identidad,Crítico,1.3,264.0
+Vida Cámara,Intrusión En Correo Corporativo,Bajo,9151.74,3.0
+Interseguro,Acceso No Autorizado,Moderado,64179.8,38.0
+Rímac Seguros,Suplantación De Identidad,Crítico,2.36,178.0
+Rigel Perú,Fuga De Información,Moderado,47564.4,39.0
+Mapfre Perú Vida,Malware,Crítico,1.24,654.0
+Bnp Paribas Cardif,Acceso No Autorizado,Bajo,7330.36,15.0
+La Positiva Vida,Compromiso De Credenciales,Moderado,40081.3,32.0
+Protecta Security,Malware,Moderado,43783.6,76.0
+La Positiva Seguros,Explotación De Vulnerabilidad,Crítico,998268.0,256.0
+Avla Perú,Ataque A Proveedor,Bajo,8565.24,14.0
+Insur,Fraude Por Ingeniería Social,Alto,90027.8,188.0
+Crecer Seguros,Ransomware,Crítico,549455.0,78.0
+Rigel Perú,Explotación De Vulnerabilidad,Alto,319493.0,151.0
+Mapfre Perú,Phishing,Moderado,17217.7,17.0
+Insur,Malware,Moderado,37198.8,70.0
+Insur,Intrusión En Correo Corporativo,Moderado,79304.8,19.0
+La Positiva Seguros,Compromiso De Credenciales,Moderado,24169.3,10.0
+Rigel Perú,Acceso No Autorizado,Alto,242416.0,162.0
+Mapfre Perú Vida,Explotación De Vulnerabilidad,Alto,367024.0,82.0
+Interseguro,Suplantación De Identidad,Bajo,857.44,13.0
+Vida Cámara,Suplantación De Identidad,Alto,201986.0,166.0
+La Positiva Seguros,Fuga De Información,Moderado,27923.0,79.0
+Vida Cámara,Ataque A Proveedor,Bajo,1288.0,3.0
+Vida Cámara,Fraude Por Ingeniería Social,Alto,172003.0,72.0
+Chubb Perú,DDoS,Bajo,1823.48,11.0
+Mapfre Perú Vida,Compromiso De Credenciales,Crítico,1.14,479.0
+Rímac Seguros,Suplantación De Identidad,Crítico,1.28,356.0
+La Positiva Vida,DDoS,Bajo,3656.19,21.0
+Mapfre Perú Vida,Ataque A Proveedor,Crítico,1.55,472.0
+Rigel Perú,Fraude Por Ingeniería Social,Alto,273430.0,90.0
+Avla Perú,Suplantación De Identidad,Moderado,22382.3,16.0
+Rigel Perú,Intrusión En Correo Corporativo,Moderado,52966.8,29.0
+Mapfre Perú Vida,Ransomware,Moderado,60883.1,73.0
+La Positiva Seguros,DDoS,Crítico,1.99,655.0
+Secrex,Ransomware,Bajo,7280.1,13.0
+Avla Perú,Suplantación De Identidad,Moderado,62230.7,10.0
+Bnp Paribas Cardif,Fraude Por Ingeniería Social,Crítico,1.89,174.0
+La Positiva Vida,Fraude Por Ingeniería Social,Moderado,44368.3,87.0
+Vida Cámara,Ataque A Proveedor,Alto,428395.0,63.0
+Protecta Security,Suplantación De Identidad,Alto,371786.0,32.0
+Avla Perú,Acceso No Autorizado,Crítico,1.25,451.0
+La Positiva Vida,Suplantación De Identidad,Alto,436872.0,64.0
+Coface,Acceso No Autorizado,Moderado,40547.5,13.0
+Vida Cámara,Suplantación De Identidad,Bajo,7624.79,18.0
+Avla Perú,Explotación De Vulnerabilidad,Moderado,65477.1,61.0
+La Positiva Vida,Compromiso De Credenciales,Moderado,14948.8,90.0
+Secrex,Phishing,Alto,162588.0,212.0
+Mapfre Perú Vida,Intrusión En Correo Corporativo,Bajo,4445.27,7.0
+Crecer Seguros,Acceso No Autorizado,Moderado,58057.6,28.0
+Protecta Security,Intrusión En Correo Corporativo,Crítico,2.0,377.0
+Rímac Seguros,Suplantación De Identidad,Alto,448951.0,158.0
+Rigel Perú,Acceso No Autorizado,Crítico,1.86,158.0
+Avla Perú,Explotación De Vulnerabilidad,Moderado,24297.5,94.0
+Vida Cámara,Fuga De Información,Bajo,8504.83,5.0
+Crecer Seguros,DDoS,Crítico,572258.0,386.0
+Pacífico Seguros,Acceso No Autorizado,Bajo,1815.48,7.0
+Mapfre Perú,Suplantación De Identidad,Crítico,637011.0,159.0
+Coface,Fraude Por Ingeniería Social,Bajo,11603.0,9.0
+Secrex,Phishing,Moderado,52379.2,43.0
+Mapfre Perú,Malware,Moderado,31598.8,57.0
+Vida Cámara,DDoS,Bajo,11182.2,19.0
+Protecta Security,Intrusión En Correo Corporativo,Bajo,6846.97,11.0
+Crecer Seguros,Explotación De Vulnerabilidad,Moderado,38859.9,9.0
+Insur,Ataque A Proveedor,Alto,251036.0,93.0
+Insur,Ransomware,Moderado,55853.7,48.0
+Bnp Paribas Cardif,Explotación De Vulnerabilidad,Moderado,74544.3,17.0
+Hdi Seguros,Intrusión En Correo Corporativo,Crítico,2.25,81.0
+Coface,Compromiso De Credenciales,Alto,421995.0,156.0
+Hdi Seguros,DDoS,Bajo,7160.57,18.0
+Interseguro,Intrusión En Correo Corporativo,Bajo,11016.1,23.0
+La Positiva Vida,Fuga De Información,Alto,411906.0,235.0
+Pacífico Seguros,Malware,Alto,444243.0,142.0
+Secrex,Fuga De Información,Crítico,1.54,351.0
+La Positiva Vida,Fraude Por Ingeniería Social,Crítico,1.11,361.0
+La Positiva Seguros,Suplantación De Identidad,Alto,98714.1,109.0
+Chubb Perú,Suplantación De Identidad,Alto,307948.0,137.0
+Chubb Perú,Suplantación De Identidad,Moderado,27575.3,10.0
+Rigel Perú,Compromiso De Credenciales,Bajo,6084.88,13.0
+Mapfre Perú Vida,Ataque A Proveedor,Crítico,591299.0,548.0
+Protecta Security,Intrusión En Correo Corporativo,Bajo,2460.89,21.0
+Pacífico Seguros,DDoS,Alto,398054.0,42.0
+La Positiva Seguros,DDoS,Moderado,17479.3,25.0
+Avla Perú,DDoS,Alto,279517.0,209.0
+Secrex,Explotación De Vulnerabilidad,Moderado,14968.0,66.0
+Secrex,Compromiso De Credenciales,Bajo,3351.07,4.0
+Crecer Seguros,Explotación De Vulnerabilidad,Moderado,37889.8,23.0
+La Positiva Seguros,DDoS,Bajo,1409.31,15.0
+Insur,Fuga De Información,Bajo,774.97,18.0
+Mapfre Perú Vida,Suplantación De Identidad,Crítico,2.08,463.0
+Secrex,Ransomware,Moderado,57395.3,77.0
+Coface,Ransomware,Bajo,6239.01,13.0
+La Positiva Vida,Fuga De Información,Alto,361745.0,197.0
+Pacífico Seguros,Ransomware,Moderado,20258.8,13.0
+Hdi Seguros,Phishing,Alto,285180.0,50.0
+Vida Cámara,Compromiso De Credenciales,Crítico,1.98,418.0
+Vida Cámara,Intrusión En Correo Corporativo,Bajo,4376.79,10.0
+Protecta Security,Ataque A Proveedor,Crítico,1.93,374.0
+Rímac Seguros,Ransomware,Crítico,1.58,350.0
+Bnp Paribas Cardif,Suplantación De Identidad,Alto,237301.0,163.0
+Crecer Seguros,Suplantación De Identidad,Bajo,5290.75,21.0
+Insur,Acceso No Autorizado,Crítico,2.02,104.0
+Interseguro,Explotación De Vulnerabilidad,Bajo,10219.3,20.0
+Avla Perú,Ransomware,Bajo,10818.8,17.0
+Mapfre Perú,Malware,Crítico,2.22,411.0
+Interseguro,Fraude Por Ingeniería Social,Crítico,958954.0,235.0
+Chubb Perú,DDoS,Crítico,1.9,250.0
+Pacífico Seguros,Fraude Por Ingeniería Social,Bajo,11468.9,24.0
+Interseguro,Malware,Bajo,8100.57,10.0
+Vida Cámara,Acceso No Autorizado,Moderado,32822.0,80.0
+Coface,Phishing,Moderado,70629.6,17.0
+Hdi Seguros,Explotación De Vulnerabilidad,Moderado,45295.5,25.0
+Bnp Paribas Cardif,Fraude Por Ingeniería Social,Moderado,32663.5,32.0
+Secrex,DDoS,Moderado,23370.1,41.0
+Avla Perú,Compromiso De Credenciales,Alto,102505.0,146.0
+Secrex,Explotación De Vulnerabilidad,Alto,176775.0,116.0
+Rímac Seguros,Explotación De Vulnerabilidad,Alto,435240.0,49.0
+Coface,Compromiso De Credenciales,Bajo,6312.61,8.0
+Interseguro,Malware,Moderado,71150.7,78.0
+Interseguro,Suplantación De Identidad,Alto,144989.0,27.0
+La Positiva Vida,Acceso No Autorizado,Alto,448509.0,143.0
+Chubb Perú,Malware,Crítico,1.23,208.0
+La Positiva Vida,Ransomware,Bajo,11982.2,4.0
+Secrex,Compromiso De Credenciales,Alto,410048.0,133.0
+Interseguro,Acceso No Autorizado,Moderado,79027.3,72.0
+Avla Perú,Suplantación De Identidad,Moderado,16643.5,62.0
+La Positiva Seguros,Acceso No Autorizado,Bajo,3208.49,9.0
+Coface,Phishing,Bajo,1957.72,14.0
+Insur,Compromiso De Credenciales,Bajo,10605.3,10.0
+Chubb Perú,Fraude Por Ingeniería Social,Bajo,4959.69,3.0
+Coface,Malware,Alto,182955.0,236.0
+Hdi Seguros,Fuga De Información,Bajo,11636.6,13.0
+Coface,Ransomware,Bajo,5452.53,5.0
+Interseguro,Ataque A Proveedor,Moderado,25967.3,80.0
+Hdi Seguros,Fraude Por Ingeniería Social,Bajo,3523.92,19.0
+Chubb Perú,Phishing,Alto,297723.0,25.0
+Bnp Paribas Cardif,Fraude Por Ingeniería Social,Moderado,15683.6,89.0
+Rímac Seguros,Explotación De Vulnerabilidad,Alto,243555.0,37.0
+Pacífico Seguros,Malware,Crítico,1.29,418.0
+Rigel Perú,Phishing,Crítico,1.85,177.0
+Bnp Paribas Cardif,Intrusión En Correo Corporativo,Bajo,4257.27,14.0
+Avla Perú,Fuga De Información,Bajo,10784.1,22.0
+Mapfre Perú,Suplantación De Identidad,Alto,296287.0,234.0
+Bnp Paribas Cardif,Fuga De Información,Alto,351186.0,54.0
+Avla Perú,Compromiso De Credenciales,Crítico,1.64,589.0
+Avla Perú,Fraude Por Ingeniería Social,Bajo,8097.73,3.0
+Hdi Seguros,Fraude Por Ingeniería Social,Moderado,37163.6,47.0
+Crecer Seguros,Phishing,Crítico,2.35,537.0
+Pacífico Seguros,Malware,Bajo,2591.16,7.0
+Rigel Perú,Malware,Moderado,67452.3,89.0
+Chubb Perú,Fuga De Información,Crítico,514720.0,184.0
+Vida Cámara,Explotación De Vulnerabilidad,Bajo,8309.21,12.0
+Hdi Seguros,Intrusión En Correo Corporativo,Bajo,1238.63,14.0
+Chubb Perú,Acceso No Autorizado,Crítico,1.98,211.0
+Bnp Paribas Cardif,Fraude Por Ingeniería Social,Bajo,6679.86,21.0
+Mapfre Perú,Ransomware,Alto,240944.0,57.0
+Avla Perú,Malware,Bajo,7778.38,19.0
+Rigel Perú,DDoS,Moderado,16074.1,62.0
+Mapfre Perú Vida,Explotación De Vulnerabilidad,Alto,399904.0,228.0
+Coface,Explotación De Vulnerabilidad,Bajo,7886.89,15.0
+Pacífico Seguros,DDoS,Bajo,11408.0,24.0
+Secrex,Suplantación De Identidad,Crítico,578755.0,583.0
+Insur,Malware,Alto,447826.0,41.0
+Rigel Perú,Ataque A Proveedor,Moderado,28830.8,50.0
+Protecta Security,Fuga De Información,Alto,381006.0,230.0
+La Positiva Seguros,Ransomware,Crítico,1.73,199.0
+Rigel Perú,Ransomware,Alto,380355.0,166.0
+Pacífico Seguros,DDoS,Alto,107765.0,187.0
+La Positiva Seguros,Suplantación De Identidad,Moderado,42059.0,40.0
+Hdi Seguros,Compromiso De Credenciales,Crítico,653677.0,448.0
+Insur,Fuga De Información,Alto,142628.0,208.0
+Mapfre Perú,Intrusión En Correo Corporativo,Moderado,67181.8,14.0
+La Positiva Seguros,DDoS,Alto,107329.0,112.0
+Secrex,Ransomware,Bajo,10391.6,24.0
+Rigel Perú,Acceso No Autorizado,Crítico,840340.0,171.0
+Pacífico Seguros,Ataque A Proveedor,Moderado,79770.9,76.0
+Bnp Paribas Cardif,Compromiso De Credenciales,Alto,198832.0,189.0
+Mapfre Perú,Acceso No Autorizado,Crítico,1.07,87.0
+Pacífico Seguros,Ataque A Proveedor,Crítico,2.32,586.0
+Vida Cámara,Compromiso De Credenciales,Moderado,52288.3,47.0
+Bnp Paribas Cardif,Acceso No Autorizado,Crítico,1.59,302.0
+Insur,Compromiso De Credenciales,Bajo,2152.19,23.0
+Crecer Seguros,Malware,Moderado,37650.3,47.0
+Rigel Perú,Phishing,Bajo,5230.39,1.0
+Interseguro,Acceso No Autorizado,Bajo,5698.49,23.0
+Crecer Seguros,Ransomware,Moderado,34665.0,91.0
+La Positiva Seguros,Ransomware,Moderado,15645.4,25.0
+Avla Perú,Fraude Por Ingeniería Social,Bajo,8407.66,4.0
+Coface,DDoS,Moderado,34967.3,79.0
+Interseguro,Fraude Por Ingeniería Social,Bajo,7837.95,3.0
+Insur,Ataque A Proveedor,Moderado,19766.0,75.0
+Mapfre Perú Vida,Suplantación De Identidad,Moderado,77052.2,67.0
+Insur,Explotación De Vulnerabilidad,Crítico,1.94,213.0
+Insur,Suplantación De Identidad,Moderado,45437.4,96.0
+Avla Perú,Acceso No Autorizado,Alto,319083.0,224.0
+Rímac Seguros,Acceso No Autorizado,Crítico,1.17,223.0
+Hdi Seguros,Malware,Bajo,7857.63,6.0
+Hdi Seguros,Malware,Alto,135211.0,120.0
+Interseguro,Suplantación De Identidad,Crítico,1.3,264.0
+Vida Cámara,Intrusión En Correo Corporativo,Bajo,9151.74,3.0
+Interseguro,Acceso No Autorizado,Moderado,64179.8,38.0
+Rímac Seguros,Suplantación De Identidad,Crítico,2.36,178.0
+Rigel Perú,Fuga De Información,Moderado,47564.4,39.0
+Mapfre Perú Vida,Malware,Crítico,1.24,654.0
+Bnp Paribas Cardif,Acceso No Autorizado,Bajo,7330.36,15.0
+La Positiva Vida,Compromiso De Credenciales,Moderado,40081.3,32.0
+Protecta Security,Malware,Moderado,43783.6,76.0
+La Positiva Seguros,Explotación De Vulnerabilidad,Crítico,998268.0,256.0
+Avla Perú,Ataque A Proveedor,Bajo,8565.24,14.0
+Insur,Fraude Por Ingeniería Social,Alto,90027.8,188.0
+Crecer Seguros,Ransomware,Crítico,549455.0,78.0
+Rigel Perú,Explotación De Vulnerabilidad,Alto,319493.0,151.0
+Mapfre Perú,Phishing,Moderado,17217.7,17.0
+Insur,Malware,Moderado,37198.8,70.0
+Insur,Intrusión En Correo Corporativo,Moderado,79304.8,19.0
+La Positiva Seguros,Compromiso De Credenciales,Moderado,24169.3,10.0
+Rigel Perú,Acceso No Autorizado,Alto,242416.0,162.0
+Mapfre Perú Vida,Explotación De Vulnerabilidad,Alto,367024.0,82.0
+Interseguro,Suplantación De Identidad,Bajo,857.44,13.0
+Vida Cámara,Suplantación De Identidad,Alto,201986.0,166.0
+La Positiva Seguros,Fuga De Información,Moderado,27923.0,79.0
+Vida Cámara,Ataque A Proveedor,Bajo,1288.0,3.0
+Vida Cámara,Fraude Por Ingeniería Social,Alto,172003.0,72.0
+Chubb Perú,DDoS,Bajo,1823.48,11.0
+Mapfre Perú Vida,Compromiso De Credenciales,Crítico,1.14,479.0
+Rímac Seguros,Suplantación De Identidad,Crítico,1.28,356.0
+La Positiva Vida,DDoS,Bajo,3656.19,21.0
+Mapfre Perú Vida,Ataque A Proveedor,Crítico,1.55,472.0
+Rigel Perú,Fraude Por Ingeniería Social,Alto,273430.0,90.0
+Avla Perú,Suplantación De Identidad,Moderado,22382.3,16.0
+Rigel Perú,Intrusión En Correo Corporativo,Moderado,52966.8,29.0
+Mapfre Perú Vida,Ransomware,Moderado,60883.1,73.0
+La Positiva Seguros,DDoS,Crítico,1.99,655.0
+Secrex,Ransomware,Bajo,7280.1,13.0
+Avla Perú,Suplantación De Identidad,Moderado,62230.7,10.0
+Bnp Paribas Cardif,Fraude Por Ingeniería Social,Crítico,1.89,174.0
+La Positiva Vida,Fraude Por Ingeniería Social,Moderado,44368.3,87.0
+Vida Cámara,Ataque A Proveedor,Alto,428395.0,63.0
+Protecta Security,Suplantación De Identidad,Alto,371786.0,32.0
+Avla Perú,Acceso No Autorizado,Crítico,1.25,451.0
+La Positiva Vida,Suplantación De Identidad,Alto,436872.0,64.0
+Coface,Acceso No Autorizado,Moderado,40547.5,13.0
+Vida Cámara,Suplantación De Identidad,Bajo,7624.79,18.0
+Avla Perú,Explotación De Vulnerabilidad,Moderado,65477.1,61.0
+La Positiva Vida,Compromiso De Credenciales,Moderado,14948.8,90.0
+Secrex,Phishing,Alto,162588.0,212.0
+Mapfre Perú Vida,Intrusión En Correo Corporativo,Bajo,4445.27,7.0
+Crecer Seguros,Acceso No Autorizado,Moderado,58057.6,28.0
+Protecta Security,Intrusión En Correo Corporativo,Crítico,2.0,377.0
+Rímac Seguros,Suplantación De Identidad,Alto,448951.0,158.0
+Rigel Perú,Acceso No Autorizado,Crítico,1.86,158.0
+Avla Perú,Explotación De Vulnerabilidad,Moderado,24297.5,94.0
+Vida Cámara,Fuga De Información,Bajo,8504.83,5.0
+Crecer Seguros,DDoS,Crítico,572258.0,386.0
+Pacífico Seguros,Acceso No Autorizado,Bajo,1815.48,7.0
+Mapfre Perú,Suplantación De Identidad,Crítico,637011.0,159.0
+Coface,Fraude Por Ingeniería Social,Bajo,11603.0,9.0
+Secrex,Phishing,Moderado,52379.2,43.0
+Mapfre Perú,Malware,Moderado,31598.8,57.0
+Vida Cámara,DDoS,Bajo,11182.2,19.0
+Protecta Security,Intrusión En Correo Corporativo,Bajo,6846.97,11.0
+Crecer Seguros,Explotación De Vulnerabilidad,Moderado,38859.9,9.0
+Insur,Ataque A Proveedor,Alto,251036.0,93.0
+Insur,Ransomware,Moderado,55853.7,48.0
+Bnp Paribas Cardif,Explotación De Vulnerabilidad,Moderado,74544.3,17.0
+Hdi Seguros,Intrusión En Correo Corporativo,Crítico,2.25,81.0
+Coface,Compromiso De Credenciales,Alto,421995.0,156.0
+Hdi Seguros,DDoS,Bajo,7160.57,18.0
+Interseguro,Intrusión En Correo Corporativo,Bajo,11016.1,23.0
+La Positiva Vida,Fuga De Información,Alto,411906.0,235.0
+Pacífico Seguros,Malware,Alto,444243.0,142.0
+Secrex,Fuga De Información,Crítico,1.54,351.0
+La Positiva Vida,Fraude Por Ingeniería Social,Crítico,1.11,361.0
+La Positiva Seguros,Suplantación De Identidad,Alto,98714.1,109.0
+Chubb Perú,Suplantación De Identidad,Alto,307948.0,137.0
+Chubb Perú,Suplantación De Identidad,Moderado,27575.3,10.0
+Rigel Perú,Compromiso De Credenciales,Bajo,6084.88,13.0
+Mapfre Perú Vida,Ataque A Proveedor,Crítico,591299.0,548.0
+Protecta Security,Intrusión En Correo Corporativo,Bajo,2460.89,21.0
+Pacífico Seguros,DDoS,Alto,398054.0,42.0
+La Positiva Seguros,DDoS,Moderado,17479.3,25.0
+Avla Perú,DDoS,Alto,279517.0,209.0
+Secrex,Explotación De Vulnerabilidad,Moderado,14968.0,66.0
+Secrex,Compromiso De Credenciales,Bajo,3351.07,4.0
+Crecer Seguros,Explotación De Vulnerabilidad,Moderado,37889.8,23.0
+La Positiva Seguros,DDoS,Bajo,1409.31,15.0
+Insur,Fuga De Información,Bajo,774.97,18.0
+Mapfre Perú Vida,Suplantación De Identidad,Crítico,2.08,463.0
+Secrex,Ransomware,Moderado,57395.3,77.0
+Coface,Ransomware,Bajo,6239.01,13.0
+La Positiva Vida,Fuga De Información,Alto,361745.0,197.0
+Pacífico Seguros,Ransomware,Moderado,20258.8,13.0
+Hdi Seguros,Phishing,Alto,285180.0,50.0
+Vida Cámara,Compromiso De Credenciales,Crítico,1.98,418.0
+Vida Cámara,Intrusión En Correo Corporativo,Bajo,4376.79,10.0
+Protecta Security,Ataque A Proveedor,Crítico,1.93,374.0
+Rímac Seguros,Ransomware,Crítico,1.58,350.0
+Bnp Paribas Cardif,Suplantación De Identidad,Alto,237301.0,163.0
+Crecer Seguros,Suplantación De Identidad,Bajo,5290.75,21.0
+Insur,Acceso No Autorizado,Crítico,2.02,104.0
+Interseguro,Explotación De Vulnerabilidad,Bajo,10219.3,20.0
+Avla Perú,Ransomware,Bajo,10818.8,17.0
+Mapfre Perú,Malware,Crítico,2.22,411.0
+Interseguro,Fraude Por Ingeniería Social,Crítico,958954.0,235.0
+Chubb Perú,DDoS,Crítico,1.9,250.0
+Pacífico Seguros,Fraude Por Ingeniería Social,Bajo,11468.9,24.0
+Interseguro,Malware,Bajo,8100.57,10.0
+Vida Cámara,Acceso No Autorizado,Moderado,32822.0,80.0
+Coface,Phishing,Moderado,70629.6,17.0
+Hdi Seguros,Explotación De Vulnerabilidad,Moderado,45295.5,25.0
+Bnp Paribas Cardif,Fraude Por Ingeniería Social,Moderado,32663.5,32.0
+Secrex,DDoS,Moderado,23370.1,41.0
+Avla Perú,Compromiso De Credenciales,Alto,102505.0,146.0
+Secrex,Explotación De Vulnerabilidad,Alto,176775.0,116.0
+Rímac Seguros,Explotación De Vulnerabilidad,Alto,435240.0,49.0
+Coface,Compromiso De Credenciales,Bajo,6312.61,8.0
+Interseguro,Malware,Moderado,71150.7,78.0
+Interseguro,Suplantación De Identidad,Alto,144989.0,27.0
+La Positiva Vida,Acceso No Autorizado,Alto,448509.0,143.0
+Chubb Perú,Malware,Crítico,1.23,208.0
+La Positiva Vida,Ransomware,Bajo,11982.2,4.0
+Secrex,Compromiso De Credenciales,Alto,410048.0,133.0
+Interseguro,Acceso No Autorizado,Moderado,79027.3,72.0
+Avla Perú,Suplantación De Identidad,Moderado,16643.5,62.0
+La Positiva Seguros,Acceso No Autorizado,Bajo,3208.49,9.0
+Coface,Phishing,Bajo,1957.72,14.0
+Insur,Compromiso De Credenciales,Bajo,10605.3,10.0
+Chubb Perú,Fraude Por Ingeniería Social,Bajo,4959.69,3.0
+Coface,Malware,Alto,182955.0,236.0
+Hdi Seguros,Fuga De Información,Bajo,11636.6,13.0
+Coface,Ransomware,Bajo,5452.53,5.0
+Interseguro,Ataque A Proveedor,Moderado,25967.3,80.0
+Hdi Seguros,Fraude Por Ingeniería Social,Bajo,3523.92,19.0
+Chubb Perú,Phishing,Alto,297723.0,25.0
+Bnp Paribas Cardif,Fraude Por Ingeniería Social,Moderado,15683.6,89.0
+Rímac Seguros,Explotación De Vulnerabilidad,Alto,243555.0,37.0
+Pacífico Seguros,Malware,Crítico,1.29,418.0
+Rigel Perú,Phishing,Crítico,1.85,177.0
+Bnp Paribas Cardif,Intrusión En Correo Corporativo,Bajo,4257.27,14.0
+Avla Perú,Fuga De Información,Bajo,10784.1,22.0
+Mapfre Perú,Suplantación De Identidad,Alto,296287.0,234.0
+Bnp Paribas Cardif,Fuga De Información,Alto,351186.0,54.0
+Avla Perú,Compromiso De Credenciales,Crítico,1.64,589.0
+Avla Perú,Fraude Por Ingeniería Social,Bajo,8097.73,3.0
+Hdi Seguros,Fraude Por Ingeniería Social,Moderado,37163.6,47.0
+Crecer Seguros,Phishing,Crítico,2.35,537.0
+Pacífico Seguros,Malware,Bajo,2591.16,7.0
+Rigel Perú,Malware,Moderado,67452.3,89.0
+Chubb Perú,Fuga De Información,Crítico,514720.0,184.0
+Vida Cámara,Explotación De Vulnerabilidad,Bajo,8309.21,12.0
+Hdi Seguros,Intrusión En Correo Corporativo,Bajo,1238.63,14.0
+Chubb Perú,Acceso No Autorizado,Crítico,1.98,211.0
+Bnp Paribas Cardif,Fraude Por Ingeniería Social,Bajo,6679.86,21.0
+Mapfre Perú,Ransomware,Alto,240944.0,57.0
+Avla Perú,Malware,Bajo,7778.38,19.0
+Rigel Perú,DDoS,Moderado,16074.1,62.0
+Mapfre Perú Vida,Explotación De Vulnerabilidad,Alto,399904.0,228.0
+Coface,Explotación De Vulnerabilidad,Bajo,7886.89,15.0
+Pacífico Seguros,DDoS,Bajo,11408.0,24.0
+Secrex,Suplantación De Identidad,Crítico,578755.0,583.0
+Insur,Malware,Alto,447826.0,41.0
+Rigel Perú,Ataque A Proveedor,Moderado,28830.8,50.0
+Protecta Security,Fuga De Información,Alto,381006.0,230.0
+La Positiva Seguros,Ransomware,Crítico,1.73,199.0
+Rigel Perú,Ransomware,Alto,380355.0,166.0
+Pacífico Seguros,DDoS,Alto,107765.0,187.0
+La Positiva Seguros,Suplantación De Identidad,Moderado,42059.0,40.0
+Hdi Seguros,Compromiso De Credenciales,Crítico,653677.0,448.0
+Insur,Fuga De Información,Alto,142628.0,208.0
+Mapfre Perú,Intrusión En Correo Corporativo,Moderado,67181.8,14.0
+La Positiva Seguros,DDoS,Alto,107329.0,112.0
+Secrex,Ransomware,Bajo,10391.6,24.0
+Rigel Perú,Acceso No Autorizado,Crítico,840340.0,171.0
+Pacífico Seguros,Ataque A Proveedor,Moderado,79770.9,76.0
+Bnp Paribas Cardif,Compromiso De Credenciales,Alto,198832.0,189.0
+Mapfre Perú,Acceso No Autorizado,Crítico,1.07,87.0
+Pacífico Seguros,Ataque A Proveedor,Crítico,2.32,586.0
+Vida Cámara,Compromiso De Credenciales,Moderado,52288.3,47.0
+Bnp Paribas Cardif,Acceso No Autorizado,Crítico,1.59,302.0
+Insur,Compromiso De Credenciales,Bajo,2152.19,23.0
+Crecer Seguros,Malware,Moderado,37650.3,47.0
+Rigel Perú,Phishing,Bajo,5230.39,1.0
+Interseguro,Acceso No Autorizado,Bajo,5698.49,23.0
+Crecer Seguros,Ransomware,Moderado,34665.0,91.0
+La Positiva Seguros,Ransomware,Moderado,15645.4,25.0
+Avla Perú,Fraude Por Ingeniería Social,Bajo,8407.66,4.0
+Coface,DDoS,Moderado,34967.3,79.0
+Interseguro,Fraude Por Ingeniería Social,Bajo,7837.95,3.0
+Insur,Ataque A Proveedor,Moderado,19766.0,75.0
+Mapfre Perú Vida,Suplantación De Identidad,Moderado,77052.2,67.0
+Insur,Explotación De Vulnerabilidad,Crítico,1.94,213.0
+Insur,Suplantación De Identidad,Moderado,45437.4,96.0
+Avla Perú,Acceso No Autorizado,Alto,319083.0,224.0
+Rímac Seguros,Acceso No Autorizado,Crítico,1.17,223.0
+Hdi Seguros,Malware,Bajo,7857.63,6.0
+Hdi Seguros,Malware,Alto,135211.0,120.0

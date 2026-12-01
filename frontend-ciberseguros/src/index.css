@@ -1,0 +1,34 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #0b1a30 !important; /* Azul oscuro corporativo */
+  color: #ffffff;
+}
+
+/* Forzar que las tarjetas tengan el color azul de tu diseño */
+.card {
+  background-color: #152a47 !important;
+  border: 1px solid #2a4365 !important;
+  color: white !important;
+}
+
+.nav-tabs {
+  border-bottom: 1px solid #2a4365;
+}
+
+.nav-tabs .nav-link { 
+  color: #a0aec0; 
+  border: none; 
+}
+
+.nav-tabs .nav-link.active { 
+  background-color: #152a47 !important; 
+  color: #63b3ed !important; 
+  border-color: transparent; 
+  border-bottom: 2px solid #63b3ed;
+}
+
+.table-dark { 
+  --bs-table-bg: #152a47; 
+  --bs-table-border-color: #2a4365;
+}
